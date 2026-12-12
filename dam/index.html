@@ -161,6 +161,8 @@ tbody th{color:#1d2733}
 </style>
 
 <style id="motion-plus-css">
+figure.has-chart>.figure-btn[hidden]{display:none!important}
+@media print{figure.has-chart>.figure-btn[hidden]{display:block!important}figure.has-chart>.lchart{display:none!important}}
 .lchart{position:relative;padding:8px 4px 4px;font-variant-numeric:tabular-nums;color:#1d2733}
 .lchart .rp{position:absolute;right:0;top:-4px;font:700 12px/1 inherit;color:var(--accent);background:var(--tint);border:0;border-radius:999px;padding:7px 12px;cursor:pointer}
 .lchart .lg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.84rem;margin:6px 0 12px;color:#3d4b59}
