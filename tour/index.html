@@ -386,7 +386,7 @@ function openReport(){
  const finish=()=>{html.classList.remove('has-cover');cover.classList.remove('leaving');window.scrollTo(0,0);
   const t=document.querySelector('.mast h1');if(t){t.setAttribute('tabindex','-1');t.focus({preventScroll:true})}
   /* 표지에 가려 있는 동안 지나간 상단 수치·그래프를 다시 재생 */
-  const top=[...document.querySelectorAll('.metrics [data-final]')].map(s=>{s.dataset.v=s.dataset.final;s.dataset.p=s.dataset.places||0;s.dataset.t=s.dataset.t||s.textContent;s.dataset.c=s.dataset.t.includes(',')?'1':'0';return s});
+  const top=[...document.querySelectorAll('.metrics [data-final]')].map(s=>{s.dataset.v=s.dataset.final;s.dataset.p=s.dataset.places||0;s.dataset.t=fmt(+s.dataset.final,+s.dataset.p,true);s.dataset.c=s.dataset.t.includes(',')?'1':'0';return s});
   run(top,950);const r=document.getElementById('replay');if(r)r.click();};
  reduced.matches?finish():setTimeout(finish,700);
 }
