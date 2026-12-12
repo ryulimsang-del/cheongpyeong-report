@@ -420,7 +420,7 @@ function tween(els,dur){ // els: [{el,from,to,d,pre,suf}]
  if(reduced){els.forEach(o=>o.el.textContent=(o.pre||'')+F(o.to,o.d)+(o.suf||''));return}
  const t0=performance.now();
  (function k(now){const f=Math.min(1,(now-t0)/dur),e=1-(1-f)**3;
-  els.forEach(o=>{const t=Math.min(1,Math.max(0,(f*dur-(o.delay||0))/(dur-(o.delay||0))));const ee=1-(1-t)**3;o.el.textContent=(o.pre||'')+F(o.from+(o.to-o.from)*ee,o.d)+(o.suf||'')});
+  els.forEach(o=>{const t=Math.min(1,Math.max(0,(f*dur-(o.delay||0))/(dur-(o.delay||0))));const ee=1-(1-t)**3;const cv=o.from+(o.to-o.from)*ee;o.el.textContent=(o.pre||'')+F(cv,o.d)+(o.suf||'');if(o.mv)o.mv(cv)});
   if(f<1)requestAnimationFrame(k)})(t0);
 }
 const NS='http://www.w3.org/2000/svg';
@@ -441,7 +441,7 @@ function build(spec,box){
   const len=p.getTotalLength?p.getTotalLength():1200;p.style.strokeDasharray=len;p.style.strokeDashoffset=len;
   spec.values.forEach((v,i)=>{const c=svg('circle',{cx:x(i),cy:y(v),r:sm?6:9,fill:spec.color,stroke:'#fff','stroke-width':3,class:'lc-dot'},s);c.style.transitionDelay=(.25+i*1.2/n)+'s';
    const t=svg('text',{x:x(i),y:y(v)-(sm?14:20),'text-anchor':'middle','font-size':FS,'font-weight':800,fill:'#1d2733',class:'lc-lab'},s);t.style.transitionDelay=(.2+i*1.2/n)+'s';t.textContent=F(v,0);
-   nums.push({el:t,from:spec.values[0],to:v,d:0,delay:i*1300/n})});
+   nums.push({el:t,from:spec.values[0],to:v,d:0,delay:i*1300/n,mv:cv=>{const yy=y(cv);c.setAttribute('cy',yy);t.setAttribute('y',yy-(sm?14:20))}})});
   after=go=>{p.style.transition=go&&!reduced?'stroke-dashoffset 1.4s cubic-bezier(.4,.1,.2,1)':'none';p.style.strokeDashoffset=go?0:len};
   if(spec.side){const sd=el('div','lc-side',wrap);spec.side.forEach(o=>{const c=el('div','',sd);if(o.badge)el('i','bd',c,o.badge);const b=el('b',o.neg?'neg':'',c);el('span','',c,o.sub);nums.push({el:b,from:o.from,to:o.to,d:o.d,suf:o.unit,delay:o.badge?200:700})})}
  }
@@ -475,9 +475,9 @@ document.querySelectorAll('figure[data-chart]').forEach(fig=>{
  const rp=document.createElement('button');rp.type='button';rp.className='rp';rp.textContent='다시 보기';box.appendChild(rp);
  btn.after(box);btn.hidden=true;fig.classList.add('has-chart');
  const c=build(spec,box);const item={box,c,played:false};charts.push(item);
- const reset=()=>{box.classList.remove('go');c.after(false);c.nums.forEach(o=>o.el.textContent=(o.pre||'')+F(o.from,o.d)+(o.suf||''))};
+ const reset=()=>{box.classList.remove('go');c.after(false);c.nums.forEach(o=>{o.el.textContent=(o.pre||'')+F(o.from,o.d)+(o.suf||'');if(o.mv)o.mv(o.from)})};
  const play=()=>{reset();requestAnimationFrame(()=>requestAnimationFrame(()=>{box.classList.add('go');c.after(true);tween(c.nums,1500)}))};
- item.reset=reset;item.play=play;item.final=()=>{box.classList.add('go');c.after(true);c.nums.forEach(o=>o.el.textContent=(o.pre||'')+F(o.to,o.d)+(o.suf||''))};
+ item.reset=reset;item.play=play;item.final=()=>{box.classList.add('go');c.after(true);c.nums.forEach(o=>{o.el.textContent=(o.pre||'')+F(o.to,o.d)+(o.suf||'');if(o.mv)o.mv(o.to)})};
  rp.addEventListener('click',play);
  reduced?item.final():reset();
 });
