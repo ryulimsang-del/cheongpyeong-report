@@ -68,6 +68,7 @@ article .unit,article td.money .cell{font-weight:700;color:var(--deep)}
 @media print{#cover,#cover-back{display:none!important}.has-cover body{overflow:visible}}
 /* 화면 밖 장은 그리지 않음(모바일 스크롤 부담 감소) */
 article>.section{content-visibility:auto;contain-intrinsic-size:auto 1300px}
+.mast h1[tabindex="-1"]:focus{outline:none}
 @media(max-width:760px){article>.section{contain-intrinsic-size:auto 2400px}}
 @media print{article>.section{content-visibility:visible}}
 </style>
