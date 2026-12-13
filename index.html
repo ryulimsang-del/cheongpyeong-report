@@ -72,8 +72,19 @@ async function copyAddress(safari=false){
   const input=document.createElement('textarea');input.value=home;
   input.style.cssText='position:fixed;top:0;opacity:0';document.body.append(input);input.select();
   let ok=false;try{ok=document.execCommand('copy')}catch(e){}input.remove();
-  if(!ok){window.prompt('아래 주소를 복사해 외부 브라우저에 붙여넣어 주세요.',home);return}
+  if(!ok){
+   let field=document.querySelector('#address');
+   if(!field){
+    field=document.createElement('input');field.id='address';field.readOnly=true;field.value=home;
+    field.setAttribute('aria-label','외부 브라우저에서 열 주소');
+    field.style.cssText='display:block;width:100%;max-width:1020px;margin:6px auto 0;font-size:16px;padding:6px';
+    field.onclick=()=>field.select();document.querySelector('.tools').append(field);
+   }
+   field.focus();field.select();field.setSelectionRange(0,home.length);
+   toast('자동 복사가 차단되었습니다. 상단 주소를 길게 눌러 복사해 주세요.');return
+  }
  }
+ document.querySelector('#address')?.remove();
  toast('주소가 복사되었습니다. '+(safari?'Safari 또는 Chrome':'Chrome/삼성 인터넷')+' 주소창에 붙여넣어 주세요.');
 }
 document.querySelector('#copy').onclick=()=>copyAddress(/iPhone|iPad|iPod/i.test(ua));
