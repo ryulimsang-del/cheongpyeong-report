@@ -5,219 +5,86 @@
 @media(max-width:680px){header{padding:22px 0}p{font-size:14px}nav{font-size:clamp(11px,3.35vw,15px);gap:4px}nav a{text-align:center;padding:4px}article{display:block;padding:15px 16px}article strong,.featured strong{font-size:17px}.buttons{margin-top:12px}.buttons a{flex:1;width:auto}h2{font-size:20px}h2 span{display:none}.digital{font-size:13px;padding:0 9px}.head{gap:5px}.featured{padding-left:11px}}
 
 .head p{color:#435f70}.head h2{flex-shrink:0}
-.tools{background:#fff;border-bottom:1px solid #b7d7d2;padding:10px 4%;box-shadow:0 3px 10px #13334a12;z-index:5}
-.tools>div{max-width:1020px;margin:auto;display:flex;align-items:center;gap:14px}
-.actions{display:flex;gap:7px;flex-shrink:0}
-button{cursor:pointer;border:1px solid #7faaa5;border-radius:9px;background:white;color:#095b56;font:inherit;font-weight:750;letter-spacing:inherit;min-height:46px;padding:0 14px}
-button:hover{background:#e7f4f2}#open{background:#104c66;color:white;border:none}
-#help{font-size:14px;color:#314d60}
-#toast{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:#102f43;color:white;padding:14px 18px;width:max-content;max-width:93%;border-radius:12px;box-shadow:0 4px 16px #0003;z-index:10;font-size:15px;pointer-events:none}
-#toast:empty{display:none}
-@media(max-width:950px),(pointer:coarse){.tools{position:sticky;top:0}.tools>div{display:block}.actions{margin-bottom:6px}#help{font-size:13px}section{scroll-margin-top:145px}}
-@media(max-width:760px){article{display:block;padding:15px 16px}.buttons{margin-top:12px;gap:6px}.buttons>*{flex:1;width:auto!important;font-size:clamp(13px,3.75vw,16px);padding:0 3px}.actions button{font-size:clamp(13px,3.7vw,16px);padding:0 8px}#open{flex:1}#homyeong .head{display:block}.head p{margin-top:4px;font-size:13px}}
-@media(max-height:480px){.tools{position:static}}
 
-.tools{position:static;padding:10px 4%;background:#fff}
-.tools>div{display:flex;justify-content:space-between;gap:10px}
-#copy{font-size:14px;white-space:nowrap;flex-shrink:0;padding:0 11px}
-header{padding:18px 0 24px;background:linear-gradient(120deg,#0a2136,#07565a)}
-header h1{font-size:20px;margin:0}
+header{padding:18px 0 22px}
 header .mast{display:flex;align-items:center;justify-content:space-between}
-header small{letter-spacing:0}
-#latest{display:block;width:min(1020px,92%);margin:16px auto 0;padding:22px 26px 10px;background:#fff;color:#102f43;border-radius:18px;border:0}
-#latest h2{display:flex;align-items:center;gap:10px;line-height:1.32;font-size:24px;margin:0 0 16px}
-#latest h2 span{display:inline-block;flex-shrink:0;background:#cff6e9;color:#005d50;padding:4px 8px;margin:0;font-size:14px;border-radius:6px}
-#latest .file{display:grid;grid-template-columns:1fr 150px 210px 170px;gap:9px;align-items:center;width:100%;padding:14px 0;border-top:1px solid #d9e5e7}
-#latest strong{font-size:18px}
-#latest small{font-size:14px;display:inline;color:#586d79;margin-left:8px;font-weight:500}
-#latest a,#latest button{display:flex;align-items:center;justify-content:center;border:1px solid #71a9a2;border-radius:9px;min-height:46px;padding:4px;color:#085d54}
-#latest .direct{background:#006e60;color:white;border-color:#006e60}
-#latest .direct:hover{background:#005f53}
-#latest .read{background:#edf7f6;border-color:#edf7f6}
-#latest output{grid-column:1/-1;font-size:14px;color:#005c53;font-weight:700}
-#latest output:empty{display:none}
-#latest [aria-busy=true] .direct{background:linear-gradient(to right,#007262 var(--pct),#365462 var(--pct))}
-#latest [aria-busy=true] .share{opacity:.65}
-@media(max-width:960px){
- #latest{padding:16px 16px 6px}
- #latest h2{font-size:20px;align-items:start;margin:0 0 12px}
- #latest .file{grid-template-columns:4fr 6fr;gap:7px;padding:12px 0}
- #latest strong,#latest .read{grid-column:1/-1}
- #latest button,#latest a{font-size:clamp(12px,3.7vw,16px)}
- #latest small{font-size:13px}
- header small{font-size:12px}
- header h1{font-size:17px}
- #help{font-size:13px;line-height:1.45}
- header{padding:12px 0 16px}
-}
-@media(max-width:360px){#latest .file{grid-template-columns:1fr}header small{display:none}}
+header h1{font-size:19px;margin:0}
+#latest{display:block;width:min(1020px,92%);margin:16px auto 0;padding:24px;background:white;color:#132e41;border-radius:16px}
+#latest h2{font-size:clamp(20px,3vw,26px);line-height:1.4}
+#latest span{display:block;color:#007569;font-size:15px;margin-bottom:4px}
+#latest div{display:flex;gap:10px;width:100%;margin-top:16px}
+#latest a,#latest button{display:flex;justify-content:center;align-items:center;min-height:60px;flex:1;font:700 18px/1.4 system-ui;color:#064e53;background:#e4f5f1;border:0;border-radius:10px;padding:10px;cursor:pointer}
+#latest .primary{background:#006c61;color:white}
+#latest .get{background:#143f58;color:white}
+#latest .original a{min-height:46px;font-size:15px;background:#f1f5f7}
+#latest [hidden]{display:none}
+#latest output{display:block;color:#395566;font-size:14px;margin-top:12px}
+@media(max-width:800px){#latest{padding:16px}#latest .mobile{flex-direction:column}#latest .original a{font-size:14px;padding:6px}header small{font-size:11px}header h1{font-size:16px}}
+@media(max-width:365px){header small{display:none}}
 </style></head><body>
-<aside class="tools" aria-label="휴대폰 저장 도움말"><div>
-<div id="help">앱 안에서 저장이 안 될 때는 우측 상단 ⋮ 메뉴 → ‘크롬/삼성인터넷/사파리로 열기’를 눌러 주세요.</div>
-<button id="copy">주소 복사</button></div></aside><div id="toast" role="status" aria-live="polite"></div>
 <header><div class="mast"><h1>청평 지역발전 자료실</h1><small>가평군 청평면 · 2026. 12. 13.</small></div>
-<article id="latest"><h2><span>최신 완성</span>호명호수 05번 군수 보고용 정책제안서</h2>
-<div class="file" data-size="4402014" role="group" aria-label="모바일 PDF">
-<strong>모바일 PDF<small>13장 · 4.40 MB</small></strong>
-<a class="direct" href="./files/homyeong/homyeong_05_governor_mobile.pdf?v=20261213-8" download="05_호명호수_전망대_군수보고용_정책제안서_모바일용.pdf">폰에 바로 저장</a>
-<button class="share" type="button">카톡·내 파일로 공유/저장</button><a class="read" href="./files/homyeong/homyeong_05_governor_mobile.pdf?v=20261213-8" target="_blank" rel="noopener">화면에서 바로 보기</a><output role="status" aria-live="polite"></output></div>
-<div class="file" data-size="17634953" role="group" aria-label="원본 4K PDF">
-<strong>원본 4K PDF<small>13장 · 17.63 MB</small></strong>
-<a class="direct" href="./files/homyeong/homyeong_05_governor_proposal.pdf?v=20261213-8" download="05_호명호수_전망대_군수보고용_정책제안서.pdf">폰에 바로 저장</a>
-<button class="share" type="button">카톡·내 파일로 공유/저장</button><a class="read" href="./files/homyeong/homyeong_05_governor_proposal.pdf?v=20261213-8" target="_blank" rel="noopener">화면에서 바로 보기</a><output role="status" aria-live="polite"></output></div>
-<div class="file" data-size="18975513" role="group" aria-label="편집용 PPTX">
-<strong>편집용 PPTX<small>13장 · 18.98 MB</small></strong>
-<a class="direct" href="./files/homyeong/homyeong_05_governor_proposal.pptx?v=20261213-8" download="05_호명호수_전망대_군수보고용_정책제안서.pptx">폰에 바로 저장</a>
-<button class="share" type="button">카톡·내 파일로 공유/저장</button><output role="status" aria-live="polite"></output></div>
+
+<article id="latest"><h2><span>최신 16장 완결판</span>호명호수 05번 군수 보고용 정책제안서</h2>
+<div class="mobile">
+<a class="primary" href="./files/homyeong/homyeong_05_governor_mobile.pdf" target="_blank" rel="noopener">PDF 바로 열기 (모바일 5MB)</a>
+<a class="get" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_05_governor_mobile.pdf" download>PDF 바로 다운로드</a>
+<button id="share" type="button" hidden>카톡·내 파일로 공유</button>
+</div>
+<div class="original">
+<a href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_05_governor_proposal.pdf" download>4K PDF 원본 다운로드</a>
+<a href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_05_governor_proposal.pptx" download>PPTX 원본 다운로드</a>
+</div>
+<output id="hint" aria-live="polite">앱에서 저장이 안 되면 Safari나 Chrome에서 열어 주세요.</output>
 </article></header>
 <nav aria-label="사업별 바로가기"><a href="#tour">청평면 종합계획</a><a href="#dam">청평댐 공도교</a><a href="#homyeong">호명호수 전망대</a></nav><main><section id="homyeong"><div class="head"><h2><span>01</span>호명호수 전망대</h2><p>정상 관람과 청평·상천의 식사·숙박을 연계합니다.</p></div><div class="list">
-<article class=""><div><strong>원안 대비 고도화 변경내역서</strong><small>PDF · 7쪽 · 0.33 MB</small></div><div class="buttons"><a data-name="04_원안_대비_고도화_변경내역서.pdf" href="files/homyeong/homyeong_04_changelog.pdf?v=20261213-6" target="_blank" rel="noopener" aria-label="원안 대비 고도화 변경내역서 바로 보기">바로 보기</a><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_04_changelog.pdf?v=20261213-6" aria-label="호명호수 전망대 원안 대비 고도화 변경내역서 PDF 폰 저장">폰 저장</a></div></article>
-<article class=""><div><strong>원안 대비 고도화 변경내역서</strong><small>DOCX · 편집용 · PDF 기준 7쪽 · 0.02 MB</small></div><div class="buttons"><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_04_changelog.docx?v=20261213-6" aria-label="호명호수 전망대 원안 대비 고도화 변경내역서 DOCX 폰 저장">폰 저장</a></div></article>
-<article class=""><div><strong>원안 정밀진단 및 보강전략 보고서</strong><small>PDF · 11쪽 · 0.72 MB</small></div><div class="buttons"><a data-name="01_원안_정밀진단_및_보강전략_보고서.pdf" href="files/homyeong/homyeong_01_diagnosis.pdf?v=20261213-6" target="_blank" rel="noopener" aria-label="원안 정밀진단 및 보강전략 보고서 바로 보기">바로 보기</a><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_01_diagnosis.pdf?v=20261213-6" aria-label="호명호수 전망대 원안 정밀진단 및 보강전략 보고서 PDF 폰 저장">폰 저장</a></div></article>
-<article class=""><div><strong>원안 정밀진단 및 보강전략 보고서</strong><small>DOCX · 편집용 · PDF 기준 11쪽 · 0.38 MB</small></div><div class="buttons"><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_01_diagnosis.docx?v=20261213-6" aria-label="호명호수 전망대 원안 정밀진단 및 보강전략 보고서 DOCX 폰 저장">폰 저장</a></div></article>
-<article class=""><div><strong>호명호수 스카이파빌리온 정책제안서</strong><small>PDF · 20쪽 · 3.00 MB</small></div><div class="buttons"><a data-name="02_호명호수_스카이파빌리온_고도화_정책제안서_세계0.1%판.pdf" href="files/homyeong/homyeong_02_proposal.pdf?v=20261213-6" target="_blank" rel="noopener" aria-label="호명호수 스카이파빌리온 정책제안서 바로 보기">바로 보기</a><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_02_proposal.pdf?v=20261213-6" aria-label="호명호수 전망대 호명호수 스카이파빌리온 정책제안서 PDF 폰 저장">폰 저장</a></div></article>
-<article class=""><div><strong>호명호수 스카이파빌리온 정책제안서</strong><small>DOCX · 편집용 · PDF 기준 20쪽 · 2.60 MB</small></div><div class="buttons"><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_02_proposal.docx?v=20261213-6" aria-label="호명호수 전망대 호명호수 스카이파빌리온 정책제안서 DOCX 폰 저장">폰 저장</a></div></article>
-<article class=""><div><strong>군수 보고 및 한수원 협의용 발표자료</strong><small>PDF · 18쪽 · 2.98 MB</small></div><div class="buttons"><a data-name="03_군수보고_및_한수원협의용_고도화_발표자료.pdf" href="files/homyeong/homyeong_03_briefing.pdf?v=20261213-6" target="_blank" rel="noopener" aria-label="군수 보고 및 한수원 협의용 발표자료 바로 보기">바로 보기</a><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_03_briefing.pdf?v=20261213-6" aria-label="호명호수 전망대 군수 보고 및 한수원 협의용 발표자료 PDF 폰 저장">폰 저장</a></div></article>
-<article class=""><div><strong>군수 보고 및 한수원 협의용 발표자료</strong><small>PPTX · 18장 · 4.31 MB</small></div><div class="buttons"><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_03_briefing.pptx?v=20261213-6" aria-label="호명호수 전망대 군수 보고 및 한수원 협의용 발표자료 PPTX 폰 저장">폰 저장</a></div></article>
-<article class="bundle"><div><strong>PDF 묶음</strong><small>ZIP · 5개 파일 · 23.04 MB</small></div><div class="buttons"><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_all_pdfs.zip?v=20261213-8" aria-label="호명호수 전망대 PDF 묶음 ZIP 폰 저장">폰 저장</a></div></article>
-<article class="bundle"><div><strong>전체 자료 묶음</strong><small>ZIP · 10개 파일 · 47.56 MB</small></div><div class="buttons"><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_all.zip?v=20261213-8" aria-label="호명호수 전망대 전체 자료 묶음 ZIP 폰 저장">폰 저장</a></div></article>
-</div></section><section id="tour"><div class="head"><h2><span>02</span>청평면 종합계획</h2><a class="digital" href="tour/">디지털 보고서 ↗</a></div><div class="list"><article class=""><div><strong>핵심 브리핑</strong><small>PDF · 27쪽 · 2.99 MB</small></div><div class="buttons"><a href="files/tour/tour_core_briefing_dist.pdf" target="_blank" rel="noopener" aria-label="핵심 브리핑 바로 보기">바로 보기</a><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/tour_core_briefing_dist.pdf" aria-label="청평면 종합계획 핵심 브리핑 PDF 폰 저장">폰 저장</a></div></article>
-<article class=""><div><strong>핵심 브리핑</strong><small>PPTX · 27장 · 59.78 MB</small></div><div class="buttons"><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/tour_core_briefing.pptx" aria-label="청평면 종합계획 핵심 브리핑 PPTX 폰 저장">폰 저장</a></div></article>
-<article class=""><div><strong>상세 브리핑</strong><small>PDF · 56쪽 · 6.07 MB</small></div><div class="buttons"><a href="files/tour/tour_detail_briefing_dist.pdf" target="_blank" rel="noopener" aria-label="상세 브리핑 바로 보기">바로 보기</a><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/tour_detail_briefing_dist.pdf" aria-label="청평면 종합계획 상세 브리핑 PDF 폰 저장">폰 저장</a></div></article>
-<article class=""><div><strong>상세 브리핑</strong><small>PPTX · 56장 · 71.67 MB</small></div><div class="buttons"><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/tour_detail_briefing.pptx" aria-label="청평면 종합계획 상세 브리핑 PPTX 폰 저장">폰 저장</a></div></article>
-<article class=""><div><strong>미리보기 영상</strong><small>MP4 · 21.4초 · 7.73 MB</small></div><div class="buttons"><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/tour_preview.mp4" aria-label="청평면 종합계획 미리보기 영상 MP4 폰 저장">폰 저장</a></div></article>
-<article class=""><div><strong>청평면 사계절 관광 종합발전계획 보고서</strong><small>DOCX · 편집용 · PDF 기준 18쪽 · 11.72 MB</small></div><div class="buttons"><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/tour_report.docx" aria-label="청평면 종합계획 청평면 사계절 관광 종합발전계획 보고서 DOCX 폰 저장">폰 저장</a></div></article>
-<article class=""><div><strong>청평면 사계절 관광 종합발전계획 보고서</strong><small>PDF · 18쪽 · 1.62 MB</small></div><div class="buttons"><a href="files/tour/tour_report.pdf" target="_blank" rel="noopener" aria-label="청평면 사계절 관광 종합발전계획 보고서 바로 보기">바로 보기</a><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/tour_report.pdf" aria-label="청평면 종합계획 청평면 사계절 관광 종합발전계획 보고서 PDF 폰 저장">폰 저장</a></div></article>
-<article class="bundle"><div><strong>PDF 묶음</strong><small>ZIP · 3개 파일 · 10.09 MB</small></div><div class="buttons"><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/cheongpyeong_tour_pdfs.zip" aria-label="청평면 종합계획 PDF 묶음 ZIP 폰 저장">폰 저장</a></div></article>
-<article class="bundle"><div><strong>전체 자료 묶음</strong><small>ZIP · 7개 파일 · 160.41 MB</small></div><div class="buttons"><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/cheongpyeong_tour_all.zip" aria-label="청평면 종합계획 전체 자료 묶음 ZIP 폰 저장">폰 저장</a></div></article>
-</div></section><section id="dam"><div class="head"><h2><span>03</span>청평댐 공도교</h2><a class="digital" href="dam/">디지털 보고서 ↗</a></div><div class="list"><article class=""><div><strong>산정표</strong><small>XLSX · 시트 2개 · 0.02 MB</small></div><div class="buttons"><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/dam_calc.xlsx" aria-label="청평댐 공도교 산정표 XLSX 폰 저장">폰 저장</a></div></article>
-<article class=""><div><strong>핵심 브리핑</strong><small>PDF · 25쪽 · 2.19 MB</small></div><div class="buttons"><a href="files/dam/dam_core_briefing_dist.pdf" target="_blank" rel="noopener" aria-label="핵심 브리핑 바로 보기">바로 보기</a><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/dam_core_briefing_dist.pdf" aria-label="청평댐 공도교 핵심 브리핑 PDF 폰 저장">폰 저장</a></div></article>
-<article class=""><div><strong>핵심 브리핑</strong><small>PPTX · 25장 · 4.63 MB</small></div><div class="buttons"><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/dam_core_briefing.pptx" aria-label="청평댐 공도교 핵심 브리핑 PPTX 폰 저장">폰 저장</a></div></article>
-<article class=""><div><strong>상세 브리핑</strong><small>PDF · 51쪽 · 2.72 MB</small></div><div class="buttons"><a href="files/dam/dam_detail_briefing_dist.pdf" target="_blank" rel="noopener" aria-label="상세 브리핑 바로 보기">바로 보기</a><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/dam_detail_briefing_dist.pdf" aria-label="청평댐 공도교 상세 브리핑 PDF 폰 저장">폰 저장</a></div></article>
-<article class=""><div><strong>상세 브리핑</strong><small>PPTX · 51장 · 7.32 MB</small></div><div class="buttons"><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/dam_detail_briefing.pptx" aria-label="청평댐 공도교 상세 브리핑 PPTX 폰 저장">폰 저장</a></div></article>
-<article class=""><div><strong>미리보기 영상</strong><small>MP4 · 21.4초 · 5.71 MB</small></div><div class="buttons"><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/dam_preview.mp4" aria-label="청평댐 공도교 미리보기 영상 MP4 폰 저장">폰 저장</a></div></article>
-<article class=""><div><strong>청평댐 공도교 보행 개방 추진방안 보고서</strong><small>DOCX · 편집용 · PDF 기준 25쪽 · 6.43 MB</small></div><div class="buttons"><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/dam_report.docx" aria-label="청평댐 공도교 청평댐 공도교 보행 개방 추진방안 보고서 DOCX 폰 저장">폰 저장</a></div></article>
-<article class=""><div><strong>청평댐 공도교 보행 개방 추진방안 보고서</strong><small>PDF · 25쪽 · 1.85 MB</small></div><div class="buttons"><a href="files/dam/dam_report.pdf" target="_blank" rel="noopener" aria-label="청평댐 공도교 보행 개방 추진방안 보고서 바로 보기">바로 보기</a><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/dam_report.pdf" aria-label="청평댐 공도교 청평댐 공도교 보행 개방 추진방안 보고서 PDF 폰 저장">폰 저장</a></div></article>
-<article class="bundle"><div><strong>PDF 묶음</strong><small>ZIP · 3개 파일 · 6.06 MB</small></div><div class="buttons"><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/cheongpyeong_dam_pdfs.zip" aria-label="청평댐 공도교 PDF 묶음 ZIP 폰 저장">폰 저장</a></div></article>
-<article class="bundle"><div><strong>전체 자료 묶음</strong><small>ZIP · 8개 파일 · 29.63 MB</small></div><div class="buttons"><a target="_blank" rel="noopener" class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/cheongpyeong_dam_all.zip" aria-label="청평댐 공도교 전체 자료 묶음 ZIP 폰 저장">폰 저장</a></div></article>
+<article class=""><div><strong>원안 대비 고도화 변경내역서</strong><small>PDF · 7쪽 · 0.33 MB</small></div><div class="buttons"><a data-name="04_원안_대비_고도화_변경내역서.pdf" href="files/homyeong/homyeong_04_changelog.pdf?v=20261213-6" target="_blank" rel="noopener" aria-label="원안 대비 고도화 변경내역서 바로 보기">바로 보기</a><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_04_changelog.pdf" aria-label="호명호수 전망대 원안 대비 고도화 변경내역서 PDF 폰 저장">폰 저장</a></div></article>
+<article class=""><div><strong>원안 대비 고도화 변경내역서</strong><small>DOCX · 편집용 · PDF 기준 7쪽 · 0.02 MB</small></div><div class="buttons"><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_04_changelog.docx" aria-label="호명호수 전망대 원안 대비 고도화 변경내역서 DOCX 폰 저장">폰 저장</a></div></article>
+<article class=""><div><strong>원안 정밀진단 및 보강전략 보고서</strong><small>PDF · 11쪽 · 0.72 MB</small></div><div class="buttons"><a data-name="01_원안_정밀진단_및_보강전략_보고서.pdf" href="files/homyeong/homyeong_01_diagnosis.pdf?v=20261213-6" target="_blank" rel="noopener" aria-label="원안 정밀진단 및 보강전략 보고서 바로 보기">바로 보기</a><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_01_diagnosis.pdf" aria-label="호명호수 전망대 원안 정밀진단 및 보강전략 보고서 PDF 폰 저장">폰 저장</a></div></article>
+<article class=""><div><strong>원안 정밀진단 및 보강전략 보고서</strong><small>DOCX · 편집용 · PDF 기준 11쪽 · 0.38 MB</small></div><div class="buttons"><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_01_diagnosis.docx" aria-label="호명호수 전망대 원안 정밀진단 및 보강전략 보고서 DOCX 폰 저장">폰 저장</a></div></article>
+<article class=""><div><strong>호명호수 스카이파빌리온 정책제안서</strong><small>PDF · 20쪽 · 3.00 MB</small></div><div class="buttons"><a data-name="02_호명호수_스카이파빌리온_고도화_정책제안서_세계0.1%판.pdf" href="files/homyeong/homyeong_02_proposal.pdf?v=20261213-6" target="_blank" rel="noopener" aria-label="호명호수 스카이파빌리온 정책제안서 바로 보기">바로 보기</a><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_02_proposal.pdf" aria-label="호명호수 전망대 호명호수 스카이파빌리온 정책제안서 PDF 폰 저장">폰 저장</a></div></article>
+<article class=""><div><strong>호명호수 스카이파빌리온 정책제안서</strong><small>DOCX · 편집용 · PDF 기준 20쪽 · 2.60 MB</small></div><div class="buttons"><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_02_proposal.docx" aria-label="호명호수 전망대 호명호수 스카이파빌리온 정책제안서 DOCX 폰 저장">폰 저장</a></div></article>
+<article class=""><div><strong>군수 보고 및 한수원 협의용 발표자료</strong><small>PDF · 18쪽 · 2.98 MB</small></div><div class="buttons"><a data-name="03_군수보고_및_한수원협의용_고도화_발표자료.pdf" href="files/homyeong/homyeong_03_briefing.pdf?v=20261213-6" target="_blank" rel="noopener" aria-label="군수 보고 및 한수원 협의용 발표자료 바로 보기">바로 보기</a><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_03_briefing.pdf" aria-label="호명호수 전망대 군수 보고 및 한수원 협의용 발표자료 PDF 폰 저장">폰 저장</a></div></article>
+<article class=""><div><strong>군수 보고 및 한수원 협의용 발표자료</strong><small>PPTX · 18장 · 4.31 MB</small></div><div class="buttons"><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_03_briefing.pptx" aria-label="호명호수 전망대 군수 보고 및 한수원 협의용 발표자료 PPTX 폰 저장">폰 저장</a></div></article>
+<article class="bundle"><div><strong>PDF 묶음</strong><small>ZIP · 5개 파일 · 23.54 MB</small></div><div class="buttons"><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_all_pdfs.zip" aria-label="호명호수 전망대 PDF 묶음 ZIP 폰 저장">폰 저장</a></div></article>
+<article class="bundle"><div><strong>전체 자료 묶음</strong><small>ZIP · 10개 파일 · 48.77 MB</small></div><div class="buttons"><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/homyeong_all.zip" aria-label="호명호수 전망대 전체 자료 묶음 ZIP 폰 저장">폰 저장</a></div></article>
+</div></section><section id="tour"><div class="head"><h2><span>02</span>청평면 종합계획</h2><a class="digital" href="tour/">디지털 보고서 ↗</a></div><div class="list"><article class=""><div><strong>핵심 브리핑</strong><small>PDF · 27쪽 · 2.99 MB</small></div><div class="buttons"><a href="files/tour/tour_core_briefing_dist.pdf" target="_blank" rel="noopener" aria-label="핵심 브리핑 바로 보기">바로 보기</a><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/tour_core_briefing_dist.pdf" aria-label="청평면 종합계획 핵심 브리핑 PDF 폰 저장">폰 저장</a></div></article>
+<article class=""><div><strong>핵심 브리핑</strong><small>PPTX · 27장 · 59.78 MB</small></div><div class="buttons"><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/tour_core_briefing.pptx" aria-label="청평면 종합계획 핵심 브리핑 PPTX 폰 저장">폰 저장</a></div></article>
+<article class=""><div><strong>상세 브리핑</strong><small>PDF · 56쪽 · 6.07 MB</small></div><div class="buttons"><a href="files/tour/tour_detail_briefing_dist.pdf" target="_blank" rel="noopener" aria-label="상세 브리핑 바로 보기">바로 보기</a><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/tour_detail_briefing_dist.pdf" aria-label="청평면 종합계획 상세 브리핑 PDF 폰 저장">폰 저장</a></div></article>
+<article class=""><div><strong>상세 브리핑</strong><small>PPTX · 56장 · 71.67 MB</small></div><div class="buttons"><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/tour_detail_briefing.pptx" aria-label="청평면 종합계획 상세 브리핑 PPTX 폰 저장">폰 저장</a></div></article>
+<article class=""><div><strong>미리보기 영상</strong><small>MP4 · 21.4초 · 7.73 MB</small></div><div class="buttons"><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/tour_preview.mp4" aria-label="청평면 종합계획 미리보기 영상 MP4 폰 저장">폰 저장</a></div></article>
+<article class=""><div><strong>청평면 사계절 관광 종합발전계획 보고서</strong><small>DOCX · 편집용 · PDF 기준 18쪽 · 11.72 MB</small></div><div class="buttons"><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/tour_report.docx" aria-label="청평면 종합계획 청평면 사계절 관광 종합발전계획 보고서 DOCX 폰 저장">폰 저장</a></div></article>
+<article class=""><div><strong>청평면 사계절 관광 종합발전계획 보고서</strong><small>PDF · 18쪽 · 1.62 MB</small></div><div class="buttons"><a href="files/tour/tour_report.pdf" target="_blank" rel="noopener" aria-label="청평면 사계절 관광 종합발전계획 보고서 바로 보기">바로 보기</a><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/tour_report.pdf" aria-label="청평면 종합계획 청평면 사계절 관광 종합발전계획 보고서 PDF 폰 저장">폰 저장</a></div></article>
+<article class="bundle"><div><strong>PDF 묶음</strong><small>ZIP · 3개 파일 · 10.09 MB</small></div><div class="buttons"><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/cheongpyeong_tour_pdfs.zip" aria-label="청평면 종합계획 PDF 묶음 ZIP 폰 저장">폰 저장</a></div></article>
+<article class="bundle"><div><strong>전체 자료 묶음</strong><small>ZIP · 7개 파일 · 160.41 MB</small></div><div class="buttons"><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/cheongpyeong_tour_all.zip" aria-label="청평면 종합계획 전체 자료 묶음 ZIP 폰 저장">폰 저장</a></div></article>
+</div></section><section id="dam"><div class="head"><h2><span>03</span>청평댐 공도교</h2><a class="digital" href="dam/">디지털 보고서 ↗</a></div><div class="list"><article class=""><div><strong>산정표</strong><small>XLSX · 시트 2개 · 0.02 MB</small></div><div class="buttons"><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/dam_calc.xlsx" aria-label="청평댐 공도교 산정표 XLSX 폰 저장">폰 저장</a></div></article>
+<article class=""><div><strong>핵심 브리핑</strong><small>PDF · 25쪽 · 2.19 MB</small></div><div class="buttons"><a href="files/dam/dam_core_briefing_dist.pdf" target="_blank" rel="noopener" aria-label="핵심 브리핑 바로 보기">바로 보기</a><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/dam_core_briefing_dist.pdf" aria-label="청평댐 공도교 핵심 브리핑 PDF 폰 저장">폰 저장</a></div></article>
+<article class=""><div><strong>핵심 브리핑</strong><small>PPTX · 25장 · 4.63 MB</small></div><div class="buttons"><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/dam_core_briefing.pptx" aria-label="청평댐 공도교 핵심 브리핑 PPTX 폰 저장">폰 저장</a></div></article>
+<article class=""><div><strong>상세 브리핑</strong><small>PDF · 51쪽 · 2.72 MB</small></div><div class="buttons"><a href="files/dam/dam_detail_briefing_dist.pdf" target="_blank" rel="noopener" aria-label="상세 브리핑 바로 보기">바로 보기</a><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/dam_detail_briefing_dist.pdf" aria-label="청평댐 공도교 상세 브리핑 PDF 폰 저장">폰 저장</a></div></article>
+<article class=""><div><strong>상세 브리핑</strong><small>PPTX · 51장 · 7.32 MB</small></div><div class="buttons"><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/dam_detail_briefing.pptx" aria-label="청평댐 공도교 상세 브리핑 PPTX 폰 저장">폰 저장</a></div></article>
+<article class=""><div><strong>미리보기 영상</strong><small>MP4 · 21.4초 · 5.71 MB</small></div><div class="buttons"><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/dam_preview.mp4" aria-label="청평댐 공도교 미리보기 영상 MP4 폰 저장">폰 저장</a></div></article>
+<article class=""><div><strong>청평댐 공도교 보행 개방 추진방안 보고서</strong><small>DOCX · 편집용 · PDF 기준 25쪽 · 6.43 MB</small></div><div class="buttons"><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/dam_report.docx" aria-label="청평댐 공도교 청평댐 공도교 보행 개방 추진방안 보고서 DOCX 폰 저장">폰 저장</a></div></article>
+<article class=""><div><strong>청평댐 공도교 보행 개방 추진방안 보고서</strong><small>PDF · 25쪽 · 1.85 MB</small></div><div class="buttons"><a href="files/dam/dam_report.pdf" target="_blank" rel="noopener" aria-label="청평댐 공도교 보행 개방 추진방안 보고서 바로 보기">바로 보기</a><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/dam_report.pdf" aria-label="청평댐 공도교 청평댐 공도교 보행 개방 추진방안 보고서 PDF 폰 저장">폰 저장</a></div></article>
+<article class="bundle"><div><strong>PDF 묶음</strong><small>ZIP · 3개 파일 · 6.06 MB</small></div><div class="buttons"><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/cheongpyeong_dam_pdfs.zip" aria-label="청평댐 공도교 PDF 묶음 ZIP 폰 저장">폰 저장</a></div></article>
+<article class="bundle"><div><strong>전체 자료 묶음</strong><small>ZIP · 8개 파일 · 29.63 MB</small></div><div class="buttons"><a download class="save" href="https://github.com/ryulimsang-del/cheongpyeong-report/releases/download/v2026-12-13/cheongpyeong_dam_all.zip" aria-label="청평댐 공도교 전체 자료 묶음 ZIP 폰 저장">폰 저장</a></div></article>
 </div></section></main><footer>PDF는 바로 볼 수 있습니다. Word 문서의 쪽수는 열람 환경에 따라 달라질 수 있습니다.</footer>
-<script>
-const home='https://ryulimsang-del.github.io/cheongpyeong-report/?v=20261213-8';
-const ua=navigator.userAgent;
-const statusBox=document.querySelector('#toast');
-let timer;
-function toast(text){
- clearTimeout(timer);statusBox.textContent=text;
- timer=setTimeout(()=>statusBox.textContent='',6000);
-}
-async function copyAddress(safari=false){
- try{await navigator.clipboard.writeText(home)}
- catch(e){
-  const input=document.createElement('textarea');input.value=home;
-  input.style.cssText='position:fixed;top:0;opacity:0';document.body.append(input);input.select();
-  let ok=false;try{ok=document.execCommand('copy')}catch(e){}input.remove();
-  if(!ok){
-   let field=document.querySelector('#address');
-   if(!field){
-    field=document.createElement('input');field.id='address';field.readOnly=true;field.value=home;
-    field.setAttribute('aria-label','외부 브라우저에서 열 주소');
-    field.style.cssText='display:block;width:100%;max-width:1020px;margin:6px auto 0;font-size:16px;padding:6px';
-    field.onclick=()=>field.select();document.querySelector('.tools').append(field);
-   }
-   field.focus();field.select();field.setSelectionRange(0,home.length);
-   toast('자동 복사가 차단되었습니다. 상단 주소를 길게 눌러 복사해 주세요.');return
-  }
- }
- document.querySelector('#address')?.remove();
- toast('주소가 복사되었습니다. '+(safari?'Safari 또는 Chrome':'Chrome/삼성 인터넷')+' 주소창에 붙여넣어 주세요.');
-}
-document.querySelector('#copy').onclick=()=>copyAddress(/iPhone|iPad|iPod/i.test(ua));
 
-function download(blob,name){
- const a=document.createElement('a'),url=URL.createObjectURL(blob);
- a.href=url;a.download=name;document.body.append(a);a.click();a.remove();
- setTimeout(()=>URL.revokeObjectURL(url),90000);
+<script>
+const button=document.querySelector('#share'),hint=document.querySelector('#hint');
+let cachedFile;
+function fallback(error){
+ if(error.name!=='AbortError') hint.textContent='공유할 수 없습니다. 위의 PDF 바로 다운로드를 눌러 주세요.';
 }
-for(const row of document.querySelectorAll('#latest .file')){
- const save=row.querySelector('.direct'),share=row.querySelector('.share'),out=row.querySelector('output');
- const ppt=save.download.endsWith('.pptx'),type=ppt?'application/vnd.openxmlformats-officedocument.presentationml.presentation':'application/pdf';
- const size=Number(row.dataset.size);
- let ready=null,busy=false;
- function progress(value){
-  row.style.setProperty('--pct',value+'%');
-  out.textContent='저장 중 '+value+'%…';
- }
- async function load(){
-  progress(0);
-  const res=await fetch(save.href,{mode:'same-origin'});
-  if(!res.ok)throw Error('http');
-  let blob;
-  if(res.body && res.body.getReader){
-   const reader=res.body.getReader(),chunks=[];
-   let total=0,prev=0;
-   for(;;){
-    const {value,done}=await reader.read();
-    if(done)break;
-    chunks.push(value);total+=value.byteLength;
-    const pct=Math.min(99,Math.floor(100*total/size));
-    if(pct!==prev){progress(pct);prev=pct}
-   }
-   blob=new Blob(chunks,{type});
-  }else blob=await res.blob();
-  if(blob.size!==size||await blob.slice(0,ppt?2:5).text()!==(ppt?'PK':'%PDF-'))throw Error('file');
-  progress(100);
-  return blob;
- }
- async function act(wantShare){
-  if(busy)return;
-  busy=true;row.setAttribute('aria-busy','true');share.disabled=true;
-  try{
-   if(!ready)ready=await load();
-   if(wantShare&&navigator.canShare&&navigator.share&&typeof File!=='undefined'){
-    const file=new File([ready],save.download,{type});
-    if(navigator.canShare({files:[file]})){
-     try{
-      await navigator.share({files:[file]});
-      out.textContent='공유 창을 닫았습니다.';return;
-     }catch(err){
-      if(err.name==='AbortError'){out.textContent='공유를 취소했습니다.';return}
-      if(err.name==='NotAllowedError'&&!navigator.userActivation?.isActive){
-       out.textContent='파일 준비 완료! 공유/저장을 한 번 더 눌러 주세요.';return;
-      }
-     }
-    }
-   }
-   download(ready,save.download);
-   out.textContent='저장 요청 완료! 폰 [내 파일 → 다운로드] 폴더를 확인하세요.';
-  }catch(err){
-   out.textContent='파일을 받지 못했습니다. 주소를 복사해 다른 브라우저에서 열어 주세요.';
-  }finally{busy=false;row.removeAttribute('aria-busy');share.disabled=false}
- }
- save.onclick=e=>{e.preventDefault();act(false)};
- share.onclick=()=>act(true);
-}
-for(const view of document.querySelectorAll('a[href^="files/"][href*=".pdf"]')){
- const share=document.createElement('button');
- const title=view.closest('article').querySelector('strong').textContent;
- share.textContent='공유·저장';share.setAttribute('aria-label',title+' 공유·저장');view.after(share);
- let file;
- share.onclick=async()=>{
-  share.disabled=true;
-  try{
-   if(!file){
-    toast('PDF 파일을 준비하고 있습니다.');
-    const res=await fetch(view.href);
-    if(!res.ok)throw Error();
-    const blob=await res.blob();
-    if(await blob.slice(0,5).text()!=='%PDF-')throw Error();
-    file=new File([blob],view.dataset.name||title+'.pdf',{type:'application/pdf'});
-   }
-   if(navigator.share&&navigator.canShare&&navigator.canShare({files:[file]})){
-    if(navigator.userActivation&&!navigator.userActivation.isActive){toast('준비가 끝났습니다. 공유·저장을 한 번 더 눌러 주세요.');return}
-    await navigator.share({files:[file],title});toast('공유 창을 닫았습니다.');
-   }else{download(file,file.name);toast('저장을 요청했습니다. 다운로드 목록을 확인해 주세요.')}
-  }catch(e){toast(e.name==='AbortError'?'공유를 취소했습니다.':'바로 보기 또는 폰 저장으로 다시 시도해 주세요.')}
-  finally{share.disabled=false}
- };
+if(navigator.share && navigator.canShare && window.File){
+ fetch('./files/homyeong/homyeong_05_governor_mobile.pdf').then(response=>{
+  if(!response.ok || !response.headers.get('content-type')?.includes('application/pdf')) throw Error();
+  return response.blob();
+ }).then(blob=>{
+  if(blob.size!==4670624)return;
+  cachedFile=new File([blob],'05_호명호수_전망대_군수보고용_정책제안서_16장.pdf',{type:'application/pdf'});
+  if(navigator.canShare({files:[cachedFile]}))button.hidden=false;
+ }).catch(()=>{button.hidden=true});
+ button.addEventListener('click',()=>{
+  try{navigator.share({files:[cachedFile]}).catch(fallback)}catch(error){fallback(error)}
+ });
 }
 </script></body></html>
