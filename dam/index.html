@@ -54,7 +54,7 @@ article .unit,article td.money .cell{font-weight:700;color:var(--deep)}
 @media(prefers-reduced-motion:reduce){#cover,#cover>img{transition:none;animation:none}}
 @media print{#cover,#cover-back{display:none!important}.has-cover body{overflow:visible}}
 </style>
-<script>if(!location.hash)document.documentElement.classList.add('has-cover')</script>
+<script>if(!location.hash || location.hash==='#cover')document.documentElement.classList.add('has-cover')</script>
 <style id="clean-design">
 body[data-id=tourism]{--deep:#0f3b36;--accent:#1f8a70;--hero1:#0b2a2a;--hero2:#123f3a;--tint:#eaf5f1;--hi:#7fe0c2}
 body[data-id=dam]{--deep:#0f2a44;--accent:#1f78b4;--hero1:#0a1c2e;--hero2:#14334f;--tint:#e8f1f8;--hi:#5cc8ff}
@@ -187,7 +187,7 @@ figure.has-chart>.figure-btn[hidden]{display:none!important}
 .cl-lab{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:clamp(6px,2vw,22px);padding:6px 4px 0;text-align:left;font-size:.86rem;color:#3d4b59}
 /* 표·그림 등장 */
 .mp-on .tbl-in tbody tr{animation:mprow .5s ease both}
-@keyframes mprow{from{opacity:0;transform:translateY(12px)}}
+@keyframes mprow{from{opacity:.55;transform:translateY(12px)}}
 .mp-on figure.bodyfig.fig-in:not(.has-chart) .figure-btn{animation:mpfig .8s ease both}
 @keyframes mpfig{from{opacity:0;transform:translateY(18px) scale(.985)}}
 @media(max-width:760px){.lc-wrap{grid-template-columns:1fr}.lc-side{grid-template-columns:repeat(3,1fr);gap:8px}.lc-side b{font-size:22px}.hb-row{grid-template-columns:96px 1fr}.cl-box{height:200px}.cl-lab{font-size:.72rem}}
@@ -213,15 +213,15 @@ html body table :is(td.amount,td.amount .cell){text-align:right!important}
 .gates details{border-left:4px solid #bc8c36;padding-left:12px}
 .lengths strong{font-variant-numeric:tabular-nums;float:right}.lengths i{display:block;background:#087872;height:12px;margin-top:9px;transform-origin:left}
 @media screen and (prefers-reduced-motion:no-preference){
-.js-motion .enter14{animation:enter14 .48s both;animation-delay:var(--delay)}
+.js-motion .enter14{animation:enter14 .48s backwards;animation-delay:var(--delay)}
 .js-motion .on14 i{animation:fill14 1s both;animation-delay:calc(var(--j)*.15s)}
 .js-motion .on14 path{stroke-dasharray:200;animation:draw14 .8s both;animation-delay:calc(var(--j)*.18s)}
 .js-motion .on14 details{animation:gate14 .7s both;animation-delay:calc(var(--j)*.18s)}}
 @keyframes gate14{from{border-color:#ccd7d9}to{border-color:#bc8c36}}
-@keyframes enter14{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes enter14{from{opacity:.58;transform:translateY(8px)}to{opacity:1;transform:none}}
 @keyframes fill14{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes draw14{from{stroke-dashoffset:200}to{stroke-dashoffset:0}}
-</style><style>.journey{border-left:3px solid #0b8176;padding:1em 1.3em;background:#eaf5f4;color:#10333f;margin:1.25em 0;word-break:keep-all;overflow-wrap:anywhere}.journey ol{padding-left:1.3em;margin:.7em 0 0}.journey li{line-height:1.8;margin:.4em 0}</style><style>.hb-bar,.st-seg,.cl-bar{transform:none!important;transition:none!important}[data-ratio]{transition:none!important}.lchart .hb-row,.lchart .st-row,.lchart .cl-col{opacity:0;transition:opacity .36s}.lchart.go :is(.hb-row,.st-row,.cl-col){opacity:1}.lchart.go :is(.hb-row,.st-row,.cl-col):nth-child(2){transition-delay:.18s}.lchart.go :is(.hb-row,.st-row,.cl-col):nth-child(n+3){transition-delay:.36s}@media print,(prefers-reduced-motion:reduce){.lchart :is(.hb-row,.st-row,.cl-col){opacity:1;transition:none}}</style><style>@media(max-width:580px){.panel .entry{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}.panel .entry a{padding:11px 8px!important;word-break:keep-all}}</style><style>#travel113 .scenes{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}#travel113 .scenes img{aspect-ratio:16/10;object-fit:cover}#travel113 figcaption{font-weight:700;font-size:15px;line-height:1.6}.files14 a{overflow-wrap:anywhere;min-height:44px}</style><style>.masthead a{display:inline-block;border-bottom:2px solid currentColor;margin:4px 12px 4px 0;padding:10px 0;font-weight:800}#joint .scenes{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}#joint .scenes img{width:100%;aspect-ratio:16/10;object-fit:cover}#joint figcaption{line-height:1.6;font-weight:700}#joint summary{font-weight:800;cursor:pointer}#north,#joint,#downloads,#travel113{scroll-margin-top:98px}</style><style>html,body{scroll-behavior:auto!important}.masthead a{color:#8deddf!important}#travel113,#joint,#downloads,.section{scroll-margin-top:115px!important}.masthead h1{word-break:keep-all}</style><style>.aerial{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin:16px 0}.aerial img{display:block;object-fit:contain;max-height:380px;width:100%;background:#12323b}.aerial figcaption{margin-top:6px}#travel113 .scenes img,#joint .scenes img{object-fit:contain;aspect-ratio:16/10;background:#12323b}</style><style>.journey116{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:14px;margin:16px 0}.journey116 figure{margin:0;background:#103442;max-width:100%;overflow:hidden}.journey116 figure img{width:100%;aspect-ratio:2.35;object-fit:cover;height:auto;display:block;border-radius:0}.journey116 figure figcaption{color:#ffdaa5;font-size:14px;text-align:left;padding:10px 14px;line-height:1.55;word-break:keep-all}</style><style>.new18{font-size:16px;line-height:1.8;word-break:keep-all;overflow-wrap:anywhere;min-width:0;max-width:100%}.new18 .strip{display:flex;flex-wrap:wrap;gap:12px;align-items:end}.new18 .strip figure{flex:1 1 205px;max-width:320px;margin:0;padding:0}.new18 .strip img{width:100%;height:auto;object-fit:contain}.new18 figcaption{font-size:13px}.new18 details{padding:14px 0;border-top:1px solid #749e96}.new18 summary{font-weight:800;cursor:pointer}.new18 .roller{max-width:100%;overflow:auto}.new18 table{min-width:580px;width:100%;border-collapse:collapse}.new18 td{padding:9px;border-bottom:1px solid #76949a}.new18 tr:first-child td{background:#12414d;color:white;text-align:center;font-weight:700}.new18 td:first-child{text-align:center}.new18 .yes{background:#bcf1da;color:#064230}.new18 .cond{background:#ffe3b8;color:#613211}</style><style id="ko-keep-all">*,*::before,*::after{word-break:keep-all!important;overflow-wrap:break-word!important;line-break:strict}</style><style>.jhero{background:#0d2933;padding:4%;color:white}.jhero svg{display:block;width:100%;max-width:700px}.jhero path[stroke]{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.7s}.jhero.on path[stroke]{stroke-dashoffset:0}.jnum{display:flex;flex-wrap:wrap;gap:16px;font-variant-numeric:tabular-nums}.jnum b{color:#ffd090}.jsplit{display:grid}.jsplit img{grid-area:1/1;width:100%;height:auto}.jsplit img:first-child{clip-path:inset(0 calc(100% - var(--cut,50%)) 0 0);z-index:1}#compare{width:100%}#action td{padding:9px}#spring img,#north img{max-width:100%}#action table{width:100%}@media(prefers-reduced-motion:reduce){.jhero path[stroke]{transition:none}}</style><style>html[lang] body{word-break:keep-all;overflow-wrap:anywhere}.vgrid{display:grid;grid-template-columns:1fr 2fr;gap:18px}.vgrid figcaption{font-size:13px;margin:6px 0 14px}.vgrid>*{min-width:0}@media(max-width:680px){.vgrid{display:block}}</style><style>p,td,th,h2,h3{word-break:keep-all;overflow-wrap:anywhere}</style><style>body,p,td,th,h1,h2,h3{word-break:keep-all;overflow-wrap:break-word}</style><style id="two-season">
+</style><style>.journey{border-left:3px solid #0b8176;padding:1em 1.3em;background:#eaf5f4;color:#10333f;margin:1.25em 0;word-break:keep-all;overflow-wrap:anywhere}.journey ol{padding-left:1.3em;margin:.7em 0 0}.journey li{line-height:1.8;margin:.4em 0}</style><style>[data-ratio]{transition:none!important}.lchart .hb-row,.lchart .st-row,.lchart .cl-col{opacity:0;transition:opacity .36s}.lchart.go :is(.hb-row,.st-row,.cl-col){opacity:1}.lchart.go :is(.hb-row,.st-row,.cl-col):nth-child(2){transition-delay:.18s}.lchart.go :is(.hb-row,.st-row,.cl-col):nth-child(n+3){transition-delay:.36s}@media print,(prefers-reduced-motion:reduce){.lchart :is(.hb-row,.st-row,.cl-col){opacity:1;transition:none}}</style><style>@media(max-width:580px){.panel .entry{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}.panel .entry a{padding:11px 8px!important;word-break:keep-all}}</style><style>#travel113 .scenes{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}#travel113 .scenes img{aspect-ratio:16/10;object-fit:cover}#travel113 figcaption{font-weight:700;font-size:15px;line-height:1.6}.files14 a{overflow-wrap:anywhere;min-height:44px}</style><style>.masthead a{display:inline-block;border-bottom:2px solid currentColor;margin:4px 12px 4px 0;padding:10px 0;font-weight:800}#joint .scenes{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}#joint .scenes img{width:100%;aspect-ratio:16/10;object-fit:cover}#joint figcaption{line-height:1.6;font-weight:700}#joint summary{font-weight:800;cursor:pointer}#north,#joint,#downloads,#travel113{scroll-margin-top:98px}</style><style>html,body{scroll-behavior:auto!important}.masthead a{color:#8deddf!important}#travel113,#joint,#downloads,.section{scroll-margin-top:115px!important}.masthead h1{word-break:keep-all}</style><style>.aerial{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin:16px 0}.aerial img{display:block;object-fit:contain;max-height:380px;width:100%;background:#12323b}.aerial figcaption{margin-top:6px}#travel113 .scenes img,#joint .scenes img{object-fit:contain;aspect-ratio:16/10;background:#12323b}</style><style>.journey116{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:14px;margin:16px 0}.journey116 figure{margin:0;background:#103442;max-width:100%;overflow:hidden}.journey116 figure img{width:100%;aspect-ratio:2.35;object-fit:cover;height:auto;display:block;border-radius:0}.journey116 figure figcaption{color:#ffdaa5;font-size:14px;text-align:left;padding:10px 14px;line-height:1.55;word-break:keep-all}</style><style>.new18{font-size:16px;line-height:1.8;word-break:keep-all;overflow-wrap:anywhere;min-width:0;max-width:100%}.new18 .strip{display:flex;flex-wrap:wrap;gap:12px;align-items:end}.new18 .strip figure{flex:1 1 205px;max-width:320px;margin:0;padding:0}.new18 .strip img{width:100%;height:auto;object-fit:contain}.new18 figcaption{font-size:13px}.new18 details{padding:14px 0;border-top:1px solid #749e96}.new18 summary{font-weight:800;cursor:pointer}.new18 .roller{max-width:100%;overflow:auto}.new18 table{min-width:580px;width:100%;border-collapse:collapse}.new18 td{padding:9px;border-bottom:1px solid #76949a}.new18 tr:first-child td{background:#12414d;color:white;text-align:center;font-weight:700}.new18 td:first-child{text-align:center}.new18 .yes{background:#bcf1da;color:#064230}.new18 .cond{background:#ffe3b8;color:#613211}</style><style id="ko-keep-all">*,*::before,*::after{word-break:keep-all!important;overflow-wrap:break-word!important;line-break:strict}</style><style>.jhero{background:#0d2933;padding:4%;color:white}.jhero svg{display:block;width:100%;max-width:700px}.jhero path[stroke]{stroke-dasharray:1;stroke-dashoffset:0}.jhero.on path[stroke]{stroke-dashoffset:0}.jnum{display:flex;flex-wrap:wrap;gap:16px;font-variant-numeric:tabular-nums}.jnum b{color:#ffd090}.jsplit{display:grid}.jsplit img{grid-area:1/1;width:100%;height:auto}.jsplit img:first-child{clip-path:inset(0 calc(100% - var(--cut,50%)) 0 0);z-index:1}#compare{width:100%}#action td{padding:9px}#spring img,#north img{max-width:100%}#action table{width:100%}@media(prefers-reduced-motion:reduce){.jhero path[stroke]{transition:none}}</style><style>html[lang] body{word-break:keep-all;overflow-wrap:anywhere}.vgrid{display:grid;grid-template-columns:1fr 2fr;gap:18px}.vgrid figcaption{font-size:13px;margin:6px 0 14px}.vgrid>*{min-width:0}@media(max-width:680px){.vgrid{display:block}}</style><style>p,td,th,h2,h3{word-break:keep-all;overflow-wrap:anywhere}</style><style>body,p,td,th,h1,h2,h3{word-break:keep-all;overflow-wrap:break-word}</style><style id="two-season">
 body[data-id=dam]{--deep:#0D2933;--accent:#15807A;--hero1:#0A2029;--hero2:#0D2933;--tint:#e8f4f2;--hi:#63E5D4;--light:#cfe6e2}
 #cover{background:#0D2933;overflow:auto}#cover:before{display:none}.has-cover #cover{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:clamp(24px,4vw,64px);padding:0 clamp(24px,4vw,64px)}
 #cover .cv-in{max-width:none;margin:0;padding:24px 0}#cover h1{font-size:clamp(34px,4.6vw,74px)!important;line-height:1.22;margin:0 0 .4em}#cover h1 em{font-style:normal;color:#63E5D4}
@@ -239,7 +239,35 @@ body[data-id=dam]{--deep:#0D2933;--accent:#15807A;--hero1:#0A2029;--hero2:#0D293
 @media screen and (prefers-reduced-motion:no-preference){.lm-js .lmap:not(.done) .b{opacity:1}.lm-js .lmap.on:not(.done) .ly:not(.b){animation:lyin .55s ease both;animation-delay:calc(.25s + var(--k)*.6s)}.lm-js .tl li{animation:none}}
 @keyframes lyin{from{opacity:0}to{opacity:1}}
 @media print{.ly{display:none!important}.two{grid-template-columns:1fr 1fr}.ml{display:none!important}.mast,.mast *,.mast .masthead p.dek,main .mast p.dek{color:#142d37!important;opacity:1!important;text-shadow:none!important}.jhero text{fill:#142d37!important}.section{padding-bottom:0!important;margin-bottom:0!important}.section .section{break-before:auto!important}#dam>h2{display:none}}
-</style><meta property="og:title" content="가평을 잇는 벚꽃길과 단풍길 · 청평댐 공도교"><meta property="og:image" content="https://ryulimsang-del.github.io/cheongpyeong-report/dam/og.png?v=2bb5aaacc9da"></head><body data-id="dam"><div aria-label="가평을 잇는 벚꽃길과 단풍길 첫 화면. 누르면 보고서 본문이 열립니다." id="cover" role="button" tabindex="-1"><div class="cv-in"><h1>가평을 잇는<br><em>벚꽃길과 단풍길</em></h1><p class="cv-dek">봄에는 북면까지, 가을에는 삼회리까지</p><p class="cv-owner">가평군 주민자치협의회장 · 청평면 주민자치회장 류임상</p><div class="cv-go"><button id="cover-open" type="button">보고서 열기</button></div></div><div class="cv-two"><figure><img alt="대성리 북한강변에 핀 벚꽃" width="2400" height="1350" src="img/720147a9c4044639.jpg"><figcaption>대성리 국민관광지 벚꽃 · 가평군 2023, 공공누리 제1유형</figcaption></figure><figure id="cover-fall"><img alt="북면 명지산 입구와 가평천의 단풍" width="1620" height="909" src="img/c1c625e630ba2002.jpg"><figcaption>사진 한국관광공사(명지산군립공원) · 공공누리 제3유형</figcaption></figure></div></div><a class="jump" href="#bom">보고서 본문으로</a><header class="rail"><a href="#top">두 계절의 길</a><nav aria-label="장 바로가기" class="chips"><a href="#bom">봄 벚꽃길</a><a href="#gaeul">가을 단풍길</a><a href="#kkeun">끊긴 횡단</a><a href="#bigyo">우회와 연결</a><a href="#yocheong">오늘 요청</a><a href="#spring">봄 구간별 안내</a><a href="#north">여섯 읍·면 단풍</a><a href="#dam">공도교 현황</a><a href="#detour">우회 비교</a><a href="#precedent">사례와 책임</a><a href="#effect">효과 검증</a><a href="#action">실행과 협의</a><a href="#downloads">자료 내려받기</a></nav><nav><button id="cover-back" type="button">표지</button><button id="show-toc" type="button">목차·검색</button><button id="print" type="button">인쇄</button></nav></header><main id="top"><section class="mast"><div class="mastgrid"><div class="masthead"><p class="issue">디지털 보고서 · 2026. 12. 30.</p><h1>가평을 잇는 벚꽃길과 단풍길</h1><p class="dek">봄에는 북면까지, 가을에는 삼회리까지</p><p>봄에는 삼회리와 대성리에서 북면으로, 가을에는 북면에서 삼회리로 걷습니다. 두 계절의 길은 삼회리와 청평 사이에서 끊깁니다.</p><nav class="ml" aria-label="먼저 볼 내용"><a href="#bom">봄 벚꽃길</a><a href="#gaeul">가을 단풍길</a><a href="#kkeun">끊긴 횡단</a><a href="#yocheong">오늘 요청</a><a href="#downloads">자료 내려받기</a></nav></div><div class="jhero"><svg viewbox="0 0 540 330" role="img" aria-label="봄에는 삼회리와 대성리에서 북면으로, 가을에는 북면에서 삼회리로"><g fill="none" stroke-width="6"><path stroke="#F5A9C0" d="M70 215 Q140 15 470 110" pathlength="1"></path><path stroke="#F4A259" d="M470 110 Q400 325 70 215" pathlength="1"></path></g><g fill="#0D2933" stroke-width="5"><circle cx="70" cy="215" r="10" stroke="#F5A9C0" pathlength="9"></circle><circle cx="470" cy="110" r="10" stroke="#F4A259" pathlength="9"></circle></g><g fill="white" font-size="21" font-weight="700"><text x="14" y="26" fill="#F5A9C0">봄</text><text x="46" y="26" font-size="19">삼회리·대성리 → 청평 → 가평읍 → 북면</text><text x="436" y="86">북면</text><text x="10" y="252">삼회리</text><text x="14" y="312" fill="#F4A259">가을</text><text x="66" y="312" font-size="19">적목용소 → 가평읍 → 청평 → 삼회리</text></g></svg></div></div></section><div class="page"><aside><details id="toc-detail" open=""><summary>목차 · 본문 검색</summary><div id="chapters"><input aria-label="본문 검색" class="find" id="find" placeholder="검색어 입력" type="search"><div id="find-result" role="status"></div><nav aria-label="목차" class="toc"><a href="#bom">봄 벚꽃길</a><a href="#gaeul">가을 단풍길</a><a href="#kkeun">끊긴 횡단</a><a href="#bigyo">우회와 연결</a><a href="#yocheong">오늘 요청</a><a href="#spring">봄 구간별 안내</a><a href="#north">여섯 읍·면 단풍</a><a href="#dam">공도교 현황</a><a href="#vision">개방 후의 하루</a><a href="#detour">우회 비교</a><a href="#town19">읍·면별 기대효과</a><a href="#precedent">사례와 책임</a><a href="#travel113">청평호와 설악</a><a href="#effect">효과 검증</a><a href="#action">실행과 협의</a><a href="#s10">수치 근거</a><a href="#s11">정정</a><a href="#s12">참고 자료</a><a href="#qa77">한수원 질의응답</a><a href="#downloads">자료 내려받기</a></nav></div></details></aside><article><section class="section fr" id="bom"><h2>삼회리와 대성리에서 핀 벚꽃이 북면까지 이어집니다</h2><p>벚꽃은 삼회리·대성리에서 먼저 핍니다. 약 5일 뒤 상천, 약 12일 뒤 북면으로 이어집니다.</p><div class="two"><figure class="lmap"><button aria-label="봄 벚꽃길 지도. 삼회리와 대성리에서 출발해 청평과 가평읍을 지나 북면까지 확대" class="figure-btn" data-enlarge="" type="button"><img loading="lazy" alt="봄 벚꽃길 지도. 삼회리와 대성리에서 출발해 청평과 가평읍을 지나 북면까지" width="1605" height="1572" src="img/e2095485479f1dca.jpg"><img loading="lazy" class="ly b" alt="" aria-hidden="true" src="img/6a8e797d142c8f8b.jpg"><img loading="lazy" class="ly" style="--k:0" alt="" aria-hidden="true" src="img/88c84f25c9c9e42b.webp"><img loading="lazy" class="ly" style="--k:1" alt="" aria-hidden="true" src="img/b4641070d75414cb.webp"><img loading="lazy" class="ly" style="--k:2" alt="" aria-hidden="true" src="img/733419b765ec549b.webp"><img loading="lazy" class="ly" style="--k:3" alt="" aria-hidden="true" src="img/0cac0ae8afec5a68.webp"></button><figcaption class="caption">〈그림 1〉 봄 벚꽃길<small>누르면 크게 볼 수 있습니다</small></figcaption><ul class="leg"><li class="u">지금 걷는 길</li><li class="c">정비·현장 확인할 길</li><li class="n">개방 협의가 필요한 길</li></ul></figure><div><figure class="ph"><button aria-label="가평읍 보납산 앞 둑방길 벚꽃과 개나리 확대" class="figure-btn" data-enlarge="" type="button"><img alt="가평읍 보납산 앞 둑방길 벚꽃과 개나리" loading="lazy" width="2000" height="1500" src="img/9e61e98a03798ef9.jpg"></button><figcaption>가평읍 보납산 앞 둑방길 · 가평군 공식 블로그, 2025. 4.</figcaption></figure><dl class="facts"><div><dt>출발</dt><dd>삼회리, 대성리</dd></div><div><dt>약 5일 뒤</dt><dd>상천 에덴벚꽃길</dd></div><div><dt>약 12일 뒤</dt><dd>북면 목동, 성황당교</dd></div><div><dt>걷는 거리</dt><dd>전체 약 40km, 하루 10~15km씩 나눠 걷기</dd></div></dl><p><a href="#spring">구간별 거리와 보행 조건 보기</a></p></div></div><p class="source">개화 차이 주민 현장 관찰 · 길 OpenStreetMap·OSRM 경로 추정(2026. 12. 18.), 실측 전</p></section>
+</style><meta property="og:title" content="가평을 잇는 벚꽃길과 단풍길 · 청평댐 공도교"><meta property="og:image" content="https://ryulimsang-del.github.io/cheongpyeong-report/dam/og.png?v=2bb5aaacc9da"><style>
+@media screen and (max-width:820px) and (max-height:760px){
+ .has-cover #cover{padding-bottom:6px}
+ #cover .cv-in{padding:12px 0 6px}
+ #cover h1{margin-bottom:.2em;font-size:clamp(28px,8.7vw,40px)!important}
+ #cover .cv-dek,#cover .cv-owner{margin-bottom:6px;line-height:1.35}
+ #cover .cv-dek{font-size:16px}
+ #cover-open{padding:8px 20px;min-height:44px}
+ .cv-two{margin:auto;gap:6px;width:min(100%,max(210px,calc((100svh - 318px)*.887)))}
+ .cv-two figcaption{line-height:1.3}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+ .has-cover .cv-in h1,.has-cover .cv-dek,.has-cover .cv-owner{animation:enter14 .48s ease-out backwards}
+ .has-cover .cv-dek{animation-delay:90ms}
+ .has-cover .cv-owner{animation-delay:180ms}
+ .journey-start path[stroke]{animation:route-draw .88s ease-in-out backwards}
+ .journey-start path[stroke]+path{animation-delay:.94s}
+ .journey-start circle{animation:route-stop .36s ease-out 1.68s backwards}
+ .journey-start circle+circle{animation-delay:.78s}
+ @keyframes route-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+ @keyframes route-stop{from{stroke-width:5}45%{stroke-width:13}to{stroke-width:5}}
+}
+.lchart:not(.go) *{transition:none!important}
+@media print,(prefers-reduced-motion:reduce){
+ .mp-on .tbl-in tbody tr,.mp-on figure.bodyfig.fig-in .figure-btn,.lchart *{animation:none!important;transition:none!important}
+}
+</style>
+<noscript><style>@media screen{#cover{position:static;display:block;padding:20px}#cover-open,#cover-back{display:none}.cv-two{width:min(100%,720px)}}</style></noscript>
+</head><body data-id="dam"><div aria-label="가평을 잇는 벚꽃길과 단풍길 첫 화면. 누르면 보고서 본문이 열립니다." id="cover" role="button" tabindex="-1"><div class="cv-in"><h1>가평을 잇는<br><em>벚꽃길과 단풍길</em></h1><p class="cv-dek">봄에는 북면까지, 가을에는 삼회리까지</p><p class="cv-owner">가평군 주민자치협의회장 · 청평면 주민자치회장 류임상</p><div class="cv-go"><button id="cover-open" type="button">보고서 열기</button></div></div><div class="cv-two"><figure><img alt="대성리 북한강변에 핀 벚꽃" width="2400" height="1350" src="img/720147a9c4044639.jpg"><figcaption>대성리 국민관광지 벚꽃 · 가평군 2023, 공공누리 제1유형</figcaption></figure><figure id="cover-fall"><img alt="북면 명지산 입구와 가평천의 단풍" width="1620" height="909" fetchpriority="high" src="img/c1c625e630ba2002.jpg"><figcaption>사진 한국관광공사(명지산군립공원) · 공공누리 제3유형</figcaption></figure></div></div><a class="jump" href="#bom">보고서 본문으로</a><header class="rail"><a href="#top">두 계절의 길</a><nav aria-label="장 바로가기" class="chips"><a href="#bom">봄 벚꽃길</a><a href="#gaeul">가을 단풍길</a><a href="#kkeun">끊긴 횡단</a><a href="#bigyo">우회와 연결</a><a href="#yocheong">오늘 요청</a><a href="#spring">봄 구간별 안내</a><a href="#north">여섯 읍·면 단풍</a><a href="#dam">공도교 현황</a><a href="#detour">우회 비교</a><a href="#precedent">사례와 책임</a><a href="#effect">효과 검증</a><a href="#action">실행과 협의</a><a href="#downloads">자료 내려받기</a></nav><nav><button id="cover-back" type="button">표지</button><button id="show-toc" type="button">목차·검색</button><button id="print" type="button">인쇄</button></nav></header><main id="top"><section class="mast"><div class="mastgrid"><div class="masthead"><p class="issue">디지털 보고서 · 2026. 12. 30.</p><h1>가평을 잇는 벚꽃길과 단풍길</h1><p class="dek">봄에는 북면까지, 가을에는 삼회리까지</p><p>봄에는 삼회리와 대성리에서 북면으로, 가을에는 북면에서 삼회리로 걷습니다. 두 계절의 길은 삼회리와 청평 사이에서 끊깁니다.</p><nav class="ml" aria-label="먼저 볼 내용"><a href="#bom">봄 벚꽃길</a><a href="#gaeul">가을 단풍길</a><a href="#kkeun">끊긴 횡단</a><a href="#yocheong">오늘 요청</a><a href="#downloads">자료 내려받기</a></nav></div><div class="jhero"><svg viewbox="0 0 540 330" role="img" aria-label="봄에는 삼회리와 대성리에서 북면으로, 가을에는 북면에서 삼회리로"><g fill="none" stroke-width="6"><path stroke="#F5A9C0" d="M70 215 Q140 15 470 110" pathlength="1"></path><path stroke="#F4A259" d="M470 110 Q400 325 70 215" pathlength="1"></path></g><g fill="#0D2933" stroke-width="5"><circle cx="70" cy="215" r="10" stroke="#F5A9C0" pathlength="9"></circle><circle cx="470" cy="110" r="10" stroke="#F4A259" pathlength="9"></circle></g><g fill="white" font-size="21" font-weight="700"><text x="14" y="26" fill="#F5A9C0">봄</text><text x="46" y="26" font-size="19">삼회리·대성리 → 청평 → 가평읍 → 북면</text><text x="436" y="86">북면</text><text x="10" y="252">삼회리</text><text x="14" y="312" fill="#F4A259">가을</text><text x="66" y="312" font-size="19">적목용소 → 가평읍 → 청평 → 삼회리</text></g></svg></div></div></section><div class="page"><aside><details id="toc-detail" open=""><summary>목차 · 본문 검색</summary><div id="chapters"><input aria-label="본문 검색" class="find" id="find" placeholder="검색어 입력" type="search"><div id="find-result" role="status"></div><nav aria-label="목차" class="toc"><a href="#bom">봄 벚꽃길</a><a href="#gaeul">가을 단풍길</a><a href="#kkeun">끊긴 횡단</a><a href="#bigyo">우회와 연결</a><a href="#yocheong">오늘 요청</a><a href="#spring">봄 구간별 안내</a><a href="#north">여섯 읍·면 단풍</a><a href="#dam">공도교 현황</a><a href="#vision">개방 후의 하루</a><a href="#detour">우회 비교</a><a href="#town19">읍·면별 기대효과</a><a href="#precedent">사례와 책임</a><a href="#travel113">청평호와 설악</a><a href="#effect">효과 검증</a><a href="#action">실행과 협의</a><a href="#s10">수치 근거</a><a href="#s11">정정</a><a href="#s12">참고 자료</a><a href="#qa77">한수원 질의응답</a><a href="#downloads">자료 내려받기</a></nav></div></details></aside><article><section class="section fr" id="bom"><h2>삼회리와 대성리에서 핀 벚꽃이 북면까지 이어집니다</h2><p>벚꽃은 삼회리·대성리에서 먼저 핍니다. 약 5일 뒤 상천, 약 12일 뒤 북면으로 이어집니다.</p><div class="two"><figure class="lmap"><button aria-label="봄 벚꽃길 지도. 삼회리와 대성리에서 출발해 청평과 가평읍을 지나 북면까지 확대" class="figure-btn" data-enlarge="" type="button"><img loading="lazy" alt="봄 벚꽃길 지도. 삼회리와 대성리에서 출발해 청평과 가평읍을 지나 북면까지" width="1605" height="1572" src="img/e2095485479f1dca.jpg"><img loading="lazy" class="ly b" alt="" aria-hidden="true" src="img/6a8e797d142c8f8b.jpg"><img loading="lazy" class="ly" style="--k:0" alt="" aria-hidden="true" src="img/88c84f25c9c9e42b.webp"><img loading="lazy" class="ly" style="--k:1" alt="" aria-hidden="true" src="img/b4641070d75414cb.webp"><img loading="lazy" class="ly" style="--k:2" alt="" aria-hidden="true" src="img/733419b765ec549b.webp"><img loading="lazy" class="ly" style="--k:3" alt="" aria-hidden="true" src="img/0cac0ae8afec5a68.webp"></button><figcaption class="caption">〈그림 1〉 봄 벚꽃길<small>누르면 크게 볼 수 있습니다</small></figcaption><ul class="leg"><li class="u">지금 걷는 길</li><li class="c">정비·현장 확인할 길</li><li class="n">개방 협의가 필요한 길</li></ul></figure><div><figure class="ph"><button aria-label="가평읍 보납산 앞 둑방길 벚꽃과 개나리 확대" class="figure-btn" data-enlarge="" type="button"><img alt="가평읍 보납산 앞 둑방길 벚꽃과 개나리" loading="lazy" width="2000" height="1500" src="img/9e61e98a03798ef9.jpg"></button><figcaption>가평읍 보납산 앞 둑방길 · 가평군 공식 블로그, 2025. 4.</figcaption></figure><dl class="facts"><div><dt>출발</dt><dd>삼회리, 대성리</dd></div><div><dt>약 5일 뒤</dt><dd>상천 에덴벚꽃길</dd></div><div><dt>약 12일 뒤</dt><dd>북면 목동, 성황당교</dd></div><div><dt>걷는 거리</dt><dd>전체 약 40km, 하루 10~15km씩 나눠 걷기</dd></div></dl><p><a href="#spring">구간별 거리와 보행 조건 보기</a></p></div></div><p class="source">개화 차이 주민 현장 관찰 · 길 OpenStreetMap·OSRM 경로 추정(2026. 12. 18.), 실측 전</p></section>
 <section class="section fr" id="gaeul"><h2>단풍길은 적목용소에서 내려와 청평과 삼회리로 돌아옵니다</h2><p>가을에는 북면에서 출발합니다. 봄에 걸은 길을 따라 가평읍과 청평을 지나 삼회리에서 걷기를 마칩니다.</p><div class="two"><figure class="lmap"><button aria-label="가을 단풍길 지도. 북면 적목용소에서 가평읍과 청평을 지나 삼회리까지 확대" class="figure-btn" data-enlarge="" type="button"><img loading="lazy" alt="가을 단풍길 지도. 북면 적목용소에서 가평읍과 청평을 지나 삼회리까지" width="1605" height="1572" src="img/910abfb7450121e8.jpg"><img loading="lazy" class="ly b" alt="" aria-hidden="true" src="img/4ae83f6caa1d2f9d.jpg"><img loading="lazy" class="ly" style="--k:0" alt="" aria-hidden="true" src="img/afceffbabf8683f5.webp"><img loading="lazy" class="ly" style="--k:1" alt="" aria-hidden="true" src="img/29161835c4a24cfb.webp"><img loading="lazy" class="ly" style="--k:2" alt="" aria-hidden="true" src="img/998beccd98fdbb9f.webp"><img loading="lazy" class="ly" style="--k:3" alt="" aria-hidden="true" src="img/74e4a9e65033ac1b.webp"></button><figcaption class="caption">〈그림 2〉 가을 단풍길<small>누르면 크게 볼 수 있습니다</small></figcaption><ul class="leg"><li class="u">지금 걷는 길</li><li class="c">정비·현장 확인할 길</li><li class="n">개방 협의가 필요한 길</li></ul></figure><div><figure class="ph"><button aria-label="북면 명지산 계곡과 하늘구름다리 확대" class="figure-btn" data-enlarge="" type="button"><img alt="북면 명지산 계곡과 하늘구름다리" loading="lazy" width="2400" height="1350" src="img/9159bfd68952a61b.jpg"></button><figcaption>북면 명지산 하늘구름다리 · 가평군 2023, 공공누리 제1유형</figcaption></figure><dl class="facts"><div><dt>걷기 시작</dt><dd>북면 적목용소, 명지산</dd></div><div><dt>걷기 종점</dt><dd>청평을 거쳐 삼회리</dd></div><div><dt>마지막 단풍</dt><dd>화야산과 유명산, 10월 말</dd></div></dl><p>걷기 종점과 단풍이 끝나는 곳은 다릅니다. 적목용소는 출입을 제한한 이력이 있어 통제 여부를 확인한 뒤 안내합니다.</p><p><a href="#north">여섯 읍·면의 단풍 보기</a></p></div></div><p class="source">단풍 시기 가평군 공식 블로그(2026. 10. 17. 관찰) · 길 OpenStreetMap·OSRM 경로 추정, 실측 전 · 적목용소 위치는 추정</p></section>
 <section class="section fr" id="kkeun"><h2>두 계절의 길이 삼회리와 청평 사이에서 끊깁니다</h2><p>봄에는 삼회리를 나서면 강 앞에서 멈춥니다. 가을에는 청평에서 삼회리로 바로 건너지 못합니다.</p><div class="two"><figure class="lmap"><button aria-label="청평댐 공도교 주변 지도. 청평 쪽 진입부와 삼회리 쪽 진입부 사이 약 0.4km 확대" class="figure-btn" data-enlarge="" type="button"><img loading="lazy" alt="청평댐 공도교 주변 지도. 청평 쪽 진입부와 삼회리 쪽 진입부 사이 약 0.4km" width="1590" height="1361" src="img/2e81783fcf02b3da.jpg"><img loading="lazy" class="ly b" alt="" aria-hidden="true" src="img/4e71e85c4043e8b7.jpg"><img loading="lazy" class="ly" style="--k:0" alt="" aria-hidden="true" src="img/7a9ced2af7aeeb62.webp"><img loading="lazy" class="ly" style="--k:1" alt="" aria-hidden="true" src="img/1dd80115abfba0c1.webp"><img loading="lazy" class="ly" style="--k:2" alt="" aria-hidden="true" src="img/3858e663ad154386.webp"></button><figcaption class="caption">〈그림 3〉 길이 끊긴 청평댐 공도교<small>누르면 크게 볼 수 있습니다</small></figcaption><ul class="leg"><li class="u">지금 걷는 길</li><li class="c">정비·현장 확인할 길</li><li class="n">개방 협의가 필요한 길</li></ul></figure><div><figure class="ph"><button aria-label="철문과 바리케이드로 막힌 공도교 진입부 확대" class="figure-btn" data-enlarge="" type="button"><img alt="철문과 바리케이드로 막힌 공도교 진입부" loading="lazy" width="1344" height="756" src="img/800101e76d86b490.jpg"></button><figcaption>철문과 바리케이드로 막힌 진입부 · 제안자 제공</figcaption></figure><p>두 곳을 잇는 청평댐 공도교는 길이가 약 0.4km이고 일반 통행이 제한돼 있습니다. 한수원이 관리하는 국가중요시설입니다.</p><p>통행이 중단된 날짜는 관리 기록을 확인해야 합니다.</p></div></div><p class="source">청평댐 1943년 발전 개시, 1944년 완공, 제방 길이 407m(한국민족문화대백과사전) · 0.4km는 실측 전</p></section>
 <section class="section fr" id="bigyo"><h2>우회로를 점검하면서 공도교를 이을 방법을 찾습니다</h2><p>지금은 신청평대교로 돌아갑니다. 새 다리를 놓지 않고 이미 있는 댐 상판을 걷는 방안을 함께 조사합니다.</p><div class="duo"><figure><b class="g"><span class="tg">현재</span>신청평대교로 우회</b><button aria-label="신청평대교로 돌아가는 길 확대" class="figure-btn" data-enlarge="" type="button"><img alt="신청평대교로 돌아가는 길" loading="lazy" width="1890" height="1060" src="img/df2a43472c87a3f5.jpg"></button></figure><figure><b class="r"><span class="tg">제안</span>청평댐 공도교로 연결</b><button aria-label="청평댐 공도교를 건너는 길 확대" class="figure-btn" data-enlarge="" type="button"><img alt="청평댐 공도교를 건너는 길" loading="lazy" width="1890" height="1060" src="img/a2c6edc6f816084f.jpg"></button></figure></div><p class="caption">〈그림 4〉 지금 돌아가는 길과 제안하는 길</p><ul class="leg"><li class="u">지금 걷는 길</li><li class="c">정비·현장 확인할 길</li><li class="n">개방 협의가 필요한 길</li></ul><div class="table-scroll"><table><thead><tr><th scope="col">비교</th><th scope="col">신청평대교 우회</th><th scope="col">청평댐 공도교</th></tr></thead><tbody><tr><th data-label="비교" scope="row"><span class="cell">지금 상태</span></th><td data-label="신청평대교 우회"><span class="cell">돌아가는 길로 이용</span></td><td data-label="청평댐 공도교"><span class="cell">일반 통행 제한</span></td></tr><tr><th data-label="비교" scope="row"><span class="cell">좋은 점</span></th><td data-label="신청평대교 우회"><span class="cell">새 시설 없이 먼저 점검할 수 있음</span></td><td data-label="청평댐 공도교"><span class="cell">삼회리와 청평을 바로 연결</span></td></tr><tr><th data-label="비교" scope="row"><span class="cell">확인할 일</span></th><td data-label="신청평대교 우회"><span class="cell">지방도 391호선 갓길, 청평1교 보도</span></td><td data-label="청평댐 공도교"><span class="cell">구조, 수문 설비, 보안, 피난</span></td></tr><tr><th data-label="비교" scope="row"><span class="cell">비용</span></th><td data-label="신청평대교 우회"><span class="cell">보도 정비비 미산정</span></td><td data-label="청평댐 공도교"><span class="cell">시설비 8.38~16.71억 원, 운영비 연 0.93억 원(가정). 휀스 증액 미산정</span></td></tr></tbody></table></div><div class="box"><p><b><span class="tg">추천</span>우회로 안전 점검과 공도교 공동조사를 함께 시작합니다.</b></p><p>우회로 점검은 공도교를 열지 않더라도 필요합니다. 상판 옆에 데크를 덧대거나 지붕을 씌우지 않습니다.</p></div><p class="source">경기둘레길 23코스 전체 길이(공식 약 8km)는 우회 거리나 단축 거리가 아닙니다. 줄어드는 거리는 실측 뒤 산정합니다. / 길 OpenStreetMap·OSRM, 폐철길은 개략선</p></section>
@@ -1002,8 +1030,7 @@ function showMotion(group,play){
  function paint(f,complete){
   models.forEach(({e,n},i)=>{
    const progress=complete?1:Math.min(1,Math.max(0,(f-i*.055)/.82));
-   const ease=1;
-   if(!complete && f===0 && e.closest('.barrow') && !reduced.matches)e.closest('.barrow').animate([{opacity:.35},{opacity:1}],{duration:340,delay:i*115,fill:'backwards'});
+   const ease=1-(1-progress)**3;
    e.textContent=formats[i].format(n*ease);
    if(bars[i])bars[i].style.transform='scaleX('+(ease*Number(bars[i].dataset.ratio))+')';
   });
@@ -1023,7 +1050,7 @@ if('IntersectionObserver' in window){
 reduced.addEventListener('change',()=>{if(reduced.matches)groups.forEach(g=>showMotion(g,false))});
 window.addEventListener('beforeprint',()=>groups.forEach(g=>showMotion(g,false)));
 const chart=q('.interactive');
-q('#replay').addEventListener('click',()=>showMotion(chart,true));
+q('#replay').addEventListener('click',()=>{seen.add(chart);showMotion(chart,true)});
 
 </script><script>
 (()=>{
@@ -1041,7 +1068,7 @@ function show(animate){
  const t0=performance.now();
  function frame(now){
   const t=duration?Math.min(1,Math.max(0,(now-t0)/duration)):1;
-  const progress=1;
+  const progress=1-(1-t)**3;
   fields.forEach((row,i)=>{
    const target=opt.values[i],value=row.querySelector('.cp-value'),bar=row.querySelector('.cp-bar');
    value.textContent=target===null?'미제시':(target*progress).toFixed(2)+'억 원';
@@ -1062,29 +1089,28 @@ if('IntersectionObserver' in window){const io=new IntersectionObserver(entries=>
 <script id="cover-counter-js">
 (()=>{'use strict';
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-function run(spans){spans.forEach(s=>s.textContent=s.dataset.t)}
- /* 2) 표지 */
-const cover=document.getElementById('cover');if(!cover)return;
+const cover=document.getElementById('cover');
 const html=document.documentElement;
-const mastImg=document.querySelector('.mast figure img');
-if(mastImg){const im=cover.querySelector('img');const pm=im.dataset.portrait;im.src=(pm&&matchMedia('(max-aspect-ratio: 1/1)').matches)?pm:(im.dataset.landscape||mastImg.src);im.alt=mastImg.alt}
-const kp=[...cover.querySelectorAll('.cv-kpi [data-v]')];
-if(html.classList.contains('has-cover'))setTimeout(()=>run(kp,1300),350);
+const focusCover=()=>{
+ cover.scrollTop=0;
+ document.getElementById('cover-open').focus({preventScroll:true});
+};
 function openReport(){
  if(!html.classList.contains('has-cover')||cover.classList.contains('leaving'))return;
  cover.classList.add('leaving');
  const finish=()=>{html.classList.remove('has-cover');cover.classList.remove('leaving');window.scrollTo(0,0);
   const t=document.querySelector('.mast h1');if(t){t.setAttribute('tabindex','-1');t.focus({preventScroll:true})}
-  /* 표지에 가려 있는 동안 지나간 상단 수치·그래프를 다시 재생 */
-  const top=[...document.querySelectorAll('.metrics [data-final]')].map(s=>{s.dataset.v=s.dataset.final;s.dataset.p=s.dataset.places||0;s.dataset.t=s.dataset.t||s.textContent;s.dataset.c=s.dataset.t.includes(',')?'1':'0';return s});
-  run(top,950);const r=document.getElementById('replay');if(r)r.click();};
+  document.dispatchEvent(new Event('report-open'));
+ };
  reduced.matches?finish():setTimeout(finish,700);
 }
 cover.addEventListener('click',openReport);
 cover.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){openReport()}});
-document.getElementById('cover-open').focus({preventScroll:true});
-const back=document.getElementById('cover-back');
-if(back)back.addEventListener('click',()=>{html.classList.add('has-cover');run(kp);setTimeout(()=>run(kp,1300),200);document.getElementById('cover-open').focus({preventScroll:true})});
+if(html.classList.contains('has-cover'))focusCover();
+document.getElementById('cover-back')?.addEventListener('click',()=>{
+ html.classList.add('has-cover');
+ focusCover();
+});
 })();
 </script>
 <script id="clean-design-js">
@@ -1107,7 +1133,19 @@ if('IntersectionObserver' in window){
 (()=>{'use strict';
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const F=(v,d)=>new Intl.NumberFormat('ko-KR',{minimumFractionDigits:d,maximumFractionDigits:d}).format(v).replace('-','−');
-function tween(els){els.forEach(o=>{o.el.textContent=(o.pre||'')+F(o.to,o.d)+(o.suf||'');if(o.mv)o.mv(o.to)})}
+const preference=matchMedia('(prefers-reduced-motion: reduce)');
+const numberFormat=new Map();
+function paintChart(item,elapsed){
+ let more=false;
+ for(const o of item.c.nums){
+  const f=o.mv?1:Math.min(1,Math.max(0,(elapsed-o.delay)/850));
+  const value=f===1?o.to:(o.from??0)+(o.to-(o.from??0))*(1-(1-f)**3);
+  if(!numberFormat.has(o.d))numberFormat.set(o.d,new Intl.NumberFormat('ko-KR',{minimumFractionDigits:o.d,maximumFractionDigits:o.d}));
+  o.el.textContent=(o.pre||'')+numberFormat.get(o.d).format(value).replace('-','−')+(o.suf||'');
+  more ||= f<1;
+ }
+ return more;
+}
  const NS='http://www.w3.org/2000/svg';
 function svg(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e}
 function el(tag,cls,parent,html){const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.textContent=html;if(parent)parent.appendChild(e);return e}
@@ -1160,15 +1198,35 @@ document.querySelectorAll('figure[data-chart]').forEach(fig=>{
  const rp=document.createElement('button');rp.type='button';rp.className='rp';rp.textContent='다시 보기';box.appendChild(rp);
  btn.after(box);btn.hidden=true;fig.classList.add('has-chart');
  const c=build(spec,box);const item={box,c,played:false};charts.push(item);
- const reset=()=>{box.classList.remove('go');c.after(false);c.nums.forEach(o=>{o.el.textContent=(o.pre||'')+F(o.to,o.d)+(o.suf||'');if(o.mv)o.mv(o.to)})};
- const play=()=>{reset();requestAnimationFrame(()=>requestAnimationFrame(()=>{box.classList.add('go');c.after(true);tween(c.nums,1500)}))};
- item.reset=reset;item.play=play;item.final=()=>{box.classList.add('go');c.after(true);c.nums.forEach(o=>{o.el.textContent=(o.pre||'')+F(o.to,o.d)+(o.suf||'');if(o.mv)o.mv(o.to)})};
- rp.addEventListener('click',play);
- reduced?item.final():reset();
+ item.final=()=>{
+  cancelAnimationFrame(item.frame);
+  box.classList.add('go');
+  c.after(true);
+  paintChart(item,Infinity);
+ };
+ item.play=()=>{
+  item.played=true;
+  if(preference.matches)return item.final();
+  cancelAnimationFrame(item.frame);
+  box.classList.remove('go');
+  c.after(false);
+  paintChart(item,0);
+  void box.offsetWidth;
+  box.classList.add('go');
+  c.after(true);
+  const start=performance.now();
+  function step(now){
+   if(paintChart(item,now-start))item.frame=requestAnimationFrame(step);
+  }
+  item.frame=requestAnimationFrame(step);
+ };
+ rp.addEventListener('click',item.play);
+ item.final();
 });
 if('IntersectionObserver' in window&&!reduced){
- const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const it=charts.find(c=>c.box===e.target);if(it)it.play()}),{threshold:.35});
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const it=charts.find(c=>c.box===e.target);if(it&&!it.played)it.play()}),{threshold:.35});
  charts.forEach(c=>io.observe(c.box));
+ preference.addEventListener('change',()=>{if(preference.matches){io.disconnect();charts.forEach(item=>item.final())}});
  /* 표: 행이 차례로 */
  const tio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;tio.unobserve(e.target);[...e.target.querySelectorAll('tbody tr')].forEach((r,i)=>r.style.animationDelay=Math.min(i*.07,.9)+'s');e.target.classList.add('tbl-in')}),{threshold:0,rootMargin:'0px 0px -12% 0px'});
  document.querySelectorAll('article .table-scroll').forEach(t=>tio.observe(t));
@@ -1188,12 +1246,38 @@ owners.forEach(list=>{for(let i=1;i<list.length;i++){const a=list[i-1],b=list[i]
  b.dataset.f=a.dataset.v}});
 })();
 </script>
-<script>(()=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches||!window.IntersectionObserver)return;
-const root=document.documentElement;root.classList.add('js-motion');
-const obs=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;let t=e.target;obs.unobserve(t);
-if(t.classList.contains('seq')){t.classList.add('on14');t.querySelectorAll('[data-km]').forEach((a,j)=>{const start=performance.now()+150*j;function tick(now){const f=Math.max(0,Math.min(1,(now-start)/1000));a.textContent=Number(a.dataset.km).toFixed(1)+'km';if(f<1&&root.classList.contains('js-motion'))requestAnimationFrame(tick);else a.textContent=Number(a.dataset.km).toFixed(1)+'km'}requestAnimationFrame(tick)})}
-else [...t.children].slice(0,3).forEach((x,j)=>{x.style.setProperty('--delay',120*j+'ms');x.classList.add('enter14')})}),{threshold:.12});
-document.querySelectorAll('article .section,.seq').forEach(x=>obs.observe(x));addEventListener('beforeprint',()=>{root.classList.remove('js-motion');document.querySelectorAll('[data-km]').forEach(a=>a.textContent=Number(a.dataset.km).toFixed(1)+'km')})})();</script><script>(()=>{let h=document.querySelector('.jhero');new IntersectionObserver(([e],o)=>{if(!e.isIntersecting)return;o.disconnect();h.classList.add('on');if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;let t=performance.now();function count(n){let a=Math.min(1,(n-t)/1400);for(let x of h.querySelectorAll('[data-j]'))x.textContent=(x.dataset.j*a).toFixed((x.dataset.j.split('.')[1]||'').length);if(a<1)requestAnimationFrame(count)}requestAnimationFrame(count)}).observe(h)})()</script><script id="two-season-js">(()=>{const r=document.documentElement,ms=[...document.querySelectorAll('.lmap')];if(!('IntersectionObserver'in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;r.classList.add('lm-js');const o=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting||r.classList.contains('has-cover'))return;o.unobserve(e.target);e.target.classList.add('on');setTimeout(()=>e.target.classList.add('done'),3300)}),{threshold:.2});const go=()=>ms.forEach(m=>{o.unobserve(m);if(!m.classList.contains('on'))o.observe(m)});go();new MutationObserver(go).observe(r,{attributes:true,attributeFilter:['class']});addEventListener('beforeprint',()=>r.classList.remove('lm-js'))})()</script><script id="eden-motion">(()=>{'use strict';const box=document.querySelector('#eden .ed-sum'),root=document.getElementById('eden');if(!box)return;
+<script>
+(()=>{
+ const root=document.documentElement;
+ if(!window.IntersectionObserver||reduced.matches)return;
+ root.classList.add('js-motion');
+ const observer=new IntersectionObserver(entries=>{
+  for(const {target,isIntersecting} of entries){
+   if(!isIntersecting)continue;
+   observer.unobserve(target);
+   if(target.matches('.seq'))target.classList.add('on14');
+   else if(target.matches('.jhero'))target.classList.add('journey-start');
+   else target.classList.add('enter14');
+  }
+ });
+ function start(){
+  observer.observe(q('.jhero'));
+  document.querySelectorAll('.masthead,article .section,#travel113 > .new18,#s13').forEach(group=>{
+   let step=0;
+   for(const child of group.children){
+    if(child.matches('.section,.table-scroll,.bodyfig,.interactive,.two,.seq,style,script,dialog')||child.querySelector('.lmap,iframe,.section,.bodyfig,[data-motion]'))continue;
+    if(child.matches('h2,h3'))step=0;
+    child.style.setProperty('--delay',Math.min(step++,4)*85+'ms');
+    observer.observe(child);
+   }
+  });
+  document.querySelectorAll('.seq,.two > figure:not(.lmap)').forEach(el=>observer.observe(el));
+ }
+ if(root.classList.contains('has-cover'))document.addEventListener('report-open',start,{once:true});
+ else start();
+ reduced.addEventListener('change',()=>{if(reduced.matches)observer.disconnect()});
+})();
+</script><script id="two-season-js">(()=>{const r=document.documentElement,ms=[...document.querySelectorAll('.lmap')];if(!('IntersectionObserver'in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;r.classList.add('lm-js');const o=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting||r.classList.contains('has-cover'))return;o.unobserve(e.target);e.target.classList.add('on');setTimeout(()=>e.target.classList.add('done'),3300)}),{threshold:.2});const go=()=>ms.forEach(m=>{o.unobserve(m);if(!m.classList.contains('on'))o.observe(m)});go();new MutationObserver(go).observe(r,{attributes:true,attributeFilter:['class']});addEventListener('beforeprint',()=>r.classList.remove('lm-js'))})()</script><script id="eden-motion">(()=>{'use strict';const box=document.querySelector('#eden .ed-sum'),root=document.getElementById('eden');if(!box)return;
 const rm=matchMedia('(prefers-reduced-motion: reduce)'),nf=new Intl.NumberFormat('ko-KR');let raf=0;
 function paint(g,f){g.querySelectorAll('[data-ed]').forEach(e=>e.textContent=nf.format(Math.round(e.dataset.ed*f)));g.querySelectorAll('[data-edbar]').forEach(e=>e.style.transform='scaleX('+e.dataset.edbar*f+')')}
 function play(g){cancelAnimationFrame(raf);if(rm.matches){paint(root,1);return}paint(root,1);const t0=performance.now();(function tick(){const t=Math.min(1,(performance.now()-t0)/1200);paint(g,1-Math.pow(1-t,3));if(t<1)raf=requestAnimationFrame(tick)})()}
