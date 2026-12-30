@@ -1399,10 +1399,10 @@ async function mapFlow(el){
   }
   if(index===2){ctx.save();ctx.beginPath();ctx.rect(0,260,360,60);ctx.clip();ctx.drawImage(layers[0],0,0,360,H);ctx.restore()}
   ctx.save();ctx.beginPath();
-  const bound=[[284,210,159,114,44,0],[46,97,129,190,224,360],[75,207,310]][index][selected];
+  const bound=[[292,220,159,118,46,0],[46,102,122,190,223,360],[75,207,310]][index][selected];
   if(!index)ctx.rect(0,bound,360,H);else ctx.rect(0,0,360,bound);
   if(index===0)ctx.rect(95,245,175,25);
-  if(index===1)ctx.rect(130,232,230,22);
+  if(index===1)ctx.rect(130,237.5,230,11);
   if(index===2)ctx.rect(166,208,194,40);
   ctx.clip();ctx.drawImage(layers.at(-1),0,0,360,H);ctx.restore();
   const name=points[selected][2];if(label.textContent!==name)label.textContent=name;
