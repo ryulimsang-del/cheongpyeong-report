@@ -636,7 +636,7 @@ const maps=[
  [[157,44,'옛 중앙내수면연구소 호수공원'],[163,183,'청평 쪽 진입부',0,3300],[155,267,'삼회리 쪽 진입부 · 개방 협의 필요',1,2550]]
 ];
 async function mapFlow(el){
- const index=[...document.querySelectorAll('.lmap')].indexOf(el),points=maps[index];
+ const index=el.matches('#gaeul .lmap')?1:el.matches('#kkeun .lmap')?2:el.matches('#bom .lmap')?0:-1,points=maps[index];
  const [base,...layers]=el.querySelectorAll('img.ly');
  if(!base||!points)return;
  try{await Promise.all([base,...layers].map(im=>im.decode()))}catch{return}
